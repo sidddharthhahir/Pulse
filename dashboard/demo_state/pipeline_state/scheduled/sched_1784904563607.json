@@ -1,0 +1,15 @@
+{
+  "id": "sched_1784904563607",
+  "run_id": "run_1784903645963",
+  "topic_title": "top 10 claude hacks that you have to try today",
+  "pillar": "Practical AI engineering",
+  "text": "There's one line you can add to almost any Claude prompt that instantly improves its reasoning. It's not \"think carefully.\"\n\nIt's: \"Think step by step inside <thinking> tags, then critique your own answer before giving the final one.\"\n\nThat line turns Claude from a confident guesser into something that shows its work \u2014 and catches its own mistakes before you do.\n\nA few more I reach for weekly, ranked by frequency:\n\n\u2192 Self-critique loop: \"now find 3 flaws in this and fix them.\" Free second opinion, same model.\n\u2192 Persona prompting: \"you're a senior backend engineer reviewing this PR.\" Sharper feedback than asking plainly.\n\u2192 Projects with a pinned style guide: stop re-explaining tone every chat.\n\u2192 Prompt caching in the API: same codebase loaded across turns without re-paying for it \u2014 up to 90% cheaper, 85% faster on long prompts.\n\u2192 \"Give me 3 options,\" not one answer. Comparing beats regenerating.\n\nHere's my actual take: none of these are tricks. They force the model to show reasoning instead of pattern-matching to a plausible-sounding answer.\n\nMost \"prompt engineering\" advice is error-catching in disguise. The good hacks don't make outputs smarter \u2014 they make the model's mistakes visible before they ship.\n\nWhat's the one Claude habit you can't work without now?\n\n#ClaudeAI #PromptEngineering #AIEngineering #PracticalAI #BuildingInPublic",
+  "scheduled_at": "2026-07-27T09:00:00.000Z",
+  "status": "published",
+  "created_at": "2026-07-24T14:49:23.607Z",
+  "publish_result": {
+    "dry_run": false,
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7487433979420131328/",
+    "output": ""
+  }
+}

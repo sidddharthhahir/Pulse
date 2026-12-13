@@ -7,7 +7,7 @@ import { getCurrentMonthUsage, estimateCostUsd } from "@/lib/usage";
 import { readKb, parsePillars } from "@/lib/knowledge-base";
 import { getTokenMeta, daysRemaining } from "@/lib/linkedin-token";
 import { getBestPostingTime } from "@/lib/analytics";
-import { ENV_PATH } from "@/lib/paths";
+import { DEMO, ENV_PATH } from "@/lib/paths";
 import Sparkline from "@/components/Sparkline";
 
 export const dynamic = "force-dynamic";
@@ -68,14 +68,21 @@ export default async function DashboardPage() {
 
   const nextScheduled = scheduled.find((p) => p.status === "pending");
 
+  // The public demo leaves some skipped drafts out of its data. Their decisions
+  // are still recorded, so count from those there to keep run totals true.
+  const draftCount = (r: (typeof runs)[number]) =>
+    DEMO ? Math.max(r.drafts.length, Object.keys(r.decisions).length) : r.drafts.length;
+
   const draftsPerRun = [...runs]
     .reverse()
     .slice(-7)
-    .map((r) => r.drafts.length);
+    .map(draftCount);
 
   const approvedLatest = latest
     ? Object.values(latest.decisions).filter((d) => d.decision === "approved").length
     : 0;
+  const skippedLatest =
+    DEMO && latest ? Object.values(latest.decisions).filter((d) => d.decision === "skipped").length : 0;
 
   // Approximate last-published timestamp — real publish_results/ScheduledPost
   // don't carry a dedicated timestamp, so this uses the run's updated_at
@@ -129,7 +136,7 @@ export default async function DashboardPage() {
           </span>
         </Link>
       )}
-      {!hasLinkedIn && (
+      {!hasLinkedIn && !DEMO && (
         <div className="flex items-center gap-2.5 px-4 py-3 mb-6" style={{ border: "1px solid var(--border)" }}>
           <span className="w-2 h-2 rounded-full shrink-0" style={{ background: "var(--warn)" }} />
           <span className="text-[13.5px] text-term-dim">
@@ -209,7 +216,8 @@ export default async function DashboardPage() {
               {new Date(latest.created_at).toLocaleString()}
             </div>
             <div className="text-[15px] text-[oklch(0.7_0.01_90)]">
-              {latest.drafts.length} draft{latest.drafts.length === 1 ? "" : "s"} · {approvedLatest} approved
+              {draftCount(latest)} draft{draftCount(latest) === 1 ? "" : "s"} · {approvedLatest} approved
+              {skippedLatest > 0 && ` · ${skippedLatest} skipped`}
             </div>
           </>
         ) : (

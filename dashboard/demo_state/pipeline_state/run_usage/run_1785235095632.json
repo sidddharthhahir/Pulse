@@ -1,0 +1,8 @@
+{
+  "input_tokens": 8050,
+  "output_tokens": 15013,
+  "cache_read_input_tokens": 141718,
+  "cache_creation_input_tokens": 70127,
+  "web_search_requests": 12,
+  "calls": 12
+}

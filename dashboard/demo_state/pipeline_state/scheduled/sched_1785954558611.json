@@ -1,0 +1,15 @@
+{
+  "id": "sched_1785954558611",
+  "run_id": "run_1785954083938",
+  "topic_title": "Skills > prompts: the 2026 shift in how serious engineers steer coding agents",
+  "pillar": "Practical AI engineering",
+  "text": "Three skills I built into my coding agent this month replaced about 40 recurring prompts.\n\nFirst one: a code-review skill modeled on Sentry's internal standards.\n\nIt doesn't just check syntax. It flags missing error handling, monitoring gaps, logging holes. The stuff I used to catch only after something broke in production.\n\nA prompt asks for a review. A skill defines what \"reviewed\" actually means, every single time.\n\nThe other two, ranked by how often I reach for them:\n\n\u2192 A frontend-design skill encoding our actual design system. No more re-explaining spacing, tokens, and components in every landing page prompt.\n\u2192 An adversarial red-team skill that runs a critique pass before anything ships. The QA checklist I used to forget under deadline pressure.\n\nHere's the mental model shift.\n\nA prompt is something you repeat every session. A skill is something you build once and load on demand.\n\nSkills live on the filesystem. They can carry real scripts \u2014 a validate.py the agent runs deterministically instead of improvising.\n\nThat's not prompting anymore. That's automation wearing a prompt's clothes.\n\nWhat's overrated right now? Obsessing over exact wording. The real leverage is packaging what you already know into something reusable.\n\nThe runbook in a senior engineer's head. The checklist nobody documents. That's exactly what a skill is built to hold.\n\nWhat's the first piece of tribal knowledge on your team you'd turn into a skill?\n\n#AIEngineering #ClaudeAI #PracticalAI #CodingAgents #BuildingInPublic",
+  "scheduled_at": "2026-08-10T09:00:00.000Z",
+  "status": "published",
+  "created_at": "2026-08-05T18:29:18.611Z",
+  "publish_result": {
+    "dry_run": false,
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7492505898972561408/",
+    "output": ""
+  }
+}

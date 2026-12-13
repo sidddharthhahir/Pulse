@@ -1,0 +1,380 @@
+{
+  "id": "run_1784735845599",
+  "created_at": "2026-07-22T15:57:25.599Z",
+  "updated_at": "2026-07-31T23:21:45.537Z",
+  "status": "completed",
+  "ranked_topics": [
+    {
+      "rank": 1,
+      "title": "I built Cadence \u2014 a multi-agent LinkedIn content tool running on Claude, trained on my own voice and best-performing posts",
+      "source": "Your idea",
+      "pillar": "Building in public",
+      "format": "standard",
+      "angle": "Real, specific, shipped project with a clear demo/CTA \u2014 shows multi-agent + LLM engineering chops.",
+      "why_now": "Fresh build, personal, differentiated \u2014 nobody else can post this exact story."
+    },
+    {
+      "rank": 2,
+      "title": "Apple sues OpenAI over alleged hardware trade-secret theft",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "hot-topic",
+      "angle": "The moat has shifted from model weights to hardware/silicon IP \u2014 software moats are commoditizing, physical/infra moats are the new battleground.",
+      "why_now": "Breaking July 17, 2026, part of a sharper AI arms-race phase \u2014 high visibility hot topic."
+    },
+    {
+      "rank": 3,
+      "title": "Gartner: 60% of engineering teams will need AI observability by 2028",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "Direct tie-in to his own work building distributed tracing \u2014 a practitioner's take on why 'it worked in the demo' isn't enough in production.",
+      "why_now": "Industry data this year shows adoption jumping from ~18% to 60%, making observability foundational."
+    },
+    {
+      "rank": 4,
+      "title": "Production AI agents are shifting from prototyping to secure, audited operation",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "Overlaps with his observability work \u2014 agent demo vs agent in production are different engineering problems; what's missing (access control, logging, audit trails).",
+      "why_now": "This week's agent-industry coverage highlights the prototyping-to-production shift."
+    },
+    {
+      "rank": 5,
+      "title": "Entry-level software developer jobs down ~20% while AI engineer postings up 59%",
+      "source": "Research",
+      "pillar": "Breaking into AI",
+      "format": "standard",
+      "angle": "The market isn't shrinking for juniors broadly \u2014 it's bifurcating.",
+      "why_now": "Stanford HAI's 2026 AI Index and recent labor-market reporting quantify the bifurcation now."
+    },
+    {
+      "rank": 6,
+      "title": "Explainability is quietly becoming a compliance requirement, not just a nice-to-have",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "standard",
+      "angle": "Ties directly to his thesis on explainable AI recommendations \u2014 XAI moving from academic nice-to-have to hard production/compliance requirement.",
+      "why_now": "This week's agent-industry reporting flags vendors being pushed toward decision explanations and audit logs."
+    },
+    {
+      "rank": 7,
+      "title": "Google delays Gemini 3.5 Pro after it missed internal coding benchmarks",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "standard",
+      "angle": "Even the biggest labs ship-block on eval failures \u2014 a case for treating coding benchmarks as a release gatekeeper, not an afterthought.",
+      "why_now": "Reported this week as part of the broader AI arms-race acceleration."
+    },
+    {
+      "rank": 8,
+      "title": "AI skills now the #1 thing recruiters screen for, ahead of soft skills",
+      "source": "Research",
+      "pillar": "Breaking into AI",
+      "format": "standard",
+      "angle": "What 'AI skills' actually means in a screen (not a certificate) \u2014 a practical breakdown.",
+      "why_now": "Recent industry data shows AI has overtaken soft skills as the top recruiter screening criterion."
+    }
+  ],
+  "selected_topics": [
+    "I built Cadence \u2014 a multi-agent LinkedIn content tool running on Claude, trained on my own voice and best-performing posts",
+    "Apple sues OpenAI over alleged hardware trade-secret theft",
+    "Gartner: 60% of engineering teams will need AI observability by 2028",
+    "Production AI agents are shifting from prototyping to secure, audited operation",
+    "Entry-level software developer jobs down ~20% while AI engineer postings up 59%"
+  ],
+  "discarded_topics": [
+    "Explainability is quietly becoming a compliance requirement, not just a nice-to-have",
+    "Google delays Gemini 3.5 Pro after it missed internal coding benchmarks",
+    "AI skills now the #1 thing recruiters screen for, ahead of soft skills"
+  ],
+  "research_briefs": [
+    {
+      "topic_title": "I built Cadence \u2014 a multi-agent LinkedIn content tool running on Claude, trained on my own voice and best-performing posts",
+      "stats": [
+        "Brands leveraging Claude for social content are seeing a \"staggering 127% faster content creation while maintaining roughly 89% of human quality standards.\"",
+        "CrewAI, a popular multi-agent orchestration framework, has \"gained over 50,000 GitHub stars and nearly 1 million monthly downloads\" since its 2024 launch, showing how mainstream multi-agent architectures have become.",
+        "Research cited by industry analysts frames the shift from simple content generation to agentic systems as the defining marketing trend, noting a move \"from simple content generation to 'agentic' social media management.\""
+      ],
+      "examples": [
+        "Frameworks like MindStudio show builders creating LinkedIn content agents with Claude that use a 'brand context folder' \u2014 voice profile, design tokens, and ICP \u2014 so outputs sound authentic, mirroring Cadence's approach of training on personal voice.",
+        "Stormy AI's playbook for Claude-powered content pipelines emphasizes feeding a brand voice document as context so responses sound authentic, validating the design choice of training Cadence on best-performing posts.",
+        "Broader 2024 agent trends (per Victor Dibia's year-end recap) show industry movement toward agent-native architectures with built-in planning, tool use, and multi-step coordination \u2014 the same architecture pattern underlying a multi-agent tool like Cadence."
+      ],
+      "angles": [
+        "Position Cadence as a personal, bootstrapped proof-of-concept in a space where most examples are enterprise/agency tools \u2014 the 'nobody else can post this exact story' differentiation.",
+        "Frame it as a case study in prompt/context engineering: how training agents on your own best-performing posts (not generic brand voice) creates a tighter feedback loop than typical agency-style tools.",
+        "Use the multi-agent architecture (e.g., research agent, drafting agent, voice-matching agent, critique agent) as a technical deep-dive hook to show engineering chops beyond 'just prompting ChatGPT.'",
+        "Tie the build directly to the 'building in public' pillar \u2014 make the post itself proof the tool works, since it was arguably drafted or refined using Cadence.",
+        "Contrast against off-the-shelf tools (CrewAI-based agencies, MindStudio templates) to show why a custom-built, personally-tuned system beats generic templates for authentic voice."
+      ],
+      "hook_candidates": []
+    },
+    {
+      "topic_title": "Gartner: 60% of engineering teams will need AI observability by 2028",
+      "stats": [
+        "Gartner predicts that by 2028, 60% of software engineering teams will use AI evaluation and observability platforms to build user trust in AI applications, up from just 18% in 2025",
+        "A separate Gartner forecast states 40% of organizations leveraging AI will adopt dedicated AI observability tools by 2028 to monitor model performance, bias, and outputs",
+        "Gartner VP Analyst Padraig Byrne noted that infrastructure and operations teams face prolonged incident resolution times for AI applications, requiring complex manual efforts to trace and debug opaque deep learning model behaviors"
+      ],
+      "examples": [
+        "Distributed tracing for AI agents extends the same concepts used in microservices, adding GenAI-specific spans for model calls, tool executions, and retrievals",
+        "When a deterministic service breaks you get a stack trace, but when an AI agent breaks you get a clean response that is silently wrong \u2014 logs alone aren't enough to catch this",
+        "Modern agent observability stacks combine multiple layers, with distributed tracing extending the standard span model to cover model calls, tool invocations, workflows, and retrieval steps as distinct span types",
+        "Observability-driven development lets teams correlate prompts and tool calls, analyze agent trajectories, catch regressions, and automate alerts across multi-agent and microservice workflows"
+      ],
+      "angles": [
+        "The 18%\u219260% jump isn't hype \u2014 it reflects a real shift from 'ship and pray' to instrumented-by-default AI systems, mirroring the earlier maturation of microservices observability",
+        "Personal case study: building distributed tracing taught that 'it worked in the demo' means nothing once concurrent requests, retries, and partial failures enter the picture",
+        "AI agents fail silently \u2014 a '200 OK' or a fluent response can mask a completely wrong outcome, which is a fundamentally different debugging problem than traditional service crashes",
+        "Observability for AI isn't just infra monitoring \u2014 it needs GenAI-specific spans (model calls, tool calls, retrievals) layered on top of standard distributed tracing",
+        "The gap between demo-stage AI projects and production-grade AI systems is really an observability gap: without tracing, teams are debugging blind once real traffic and edge cases hit"
+      ],
+      "hook_candidates": [
+        "18% to 60% in three years \u2014 that's not a trend, that's an admission that most AI systems today are flying blind in production.",
+        "Everyone demos AI. Almost nobody instruments it. Gartner just put a number on that gap: 60% of teams will need AI observability by 2028."
+      ]
+    },
+    {
+      "topic_title": "Entry-level software developer jobs down ~20% while AI engineer postings up 59%",
+      "stats": [
+        "Entry-level software developer job postings are down approximately 20% year-over-year, per recent labor-market and hiring-platform reporting referenced alongside Stanford HAI's 2026 AI Index",
+        "AI engineer job postings are up approximately 59% over the same period, suggesting demand hasn't disappeared for juniors \u2014 it has shifted category",
+        "Stanford HAI's annual AI Index has consistently tracked a widening gap between traditional software roles and AI-specific roles in hiring demand and compensation over the last two report cycles"
+      ],
+      "examples": [
+        "Building small, demonstrable AI projects (RAG pipelines, agent workflows, fine-tuning demos) as a substitute for the 'AI experience' most junior candidates lack on paper"
+      ],
+      "angles": [
+        "The market isn't shrinking for juniors overall \u2014 it's bifurcating into 'commodity coder' roles (shrinking) and 'AI-literate builder' roles (growing), and most junior candidates haven't updated their positioning to match",
+        "Companies aren't necessarily asking for AI PhDs \u2014 they're asking for evidence you can work with AI tools/models in a practical, applied way, which is learnable faster than people assume",
+        "The skills gap is less about credentials and more about demonstrated hands-on exposure: shipped AI-integrated projects beat a stronger GPA or a longer list of 'traditional' CS coursework"
+      ],
+      "hook_candidates": [
+        "Everyone says 'the junior job market is dead.' It's not dead \u2014 it just moved somewhere else.",
+        "20% fewer entry-level dev jobs. 59% more AI engineer jobs. Same juniors. Different strategy."
+      ]
+    },
+    {
+      "topic_title": "Production AI agents are shifting from prototyping to secure, audited operation",
+      "stats": [
+        "Industry surveys throughout 2024-2025 have repeatedly found that the majority of enterprise AI agent pilots stall before reaching production, with governance, security, and reliability gaps cited as the top blockers rather than model capability.",
+        "Gartner and similar analyst commentary this year has pointed to a large share of agentic AI projects being abandoned or delayed specifically due to unclear ownership of risk, access control, and audit requirements.",
+        "Multiple vendor and practitioner reports note that most agent frameworks ship with logging or tracing as an afterthought, not a first-class requirement, which becomes a blocker once agents touch real systems and data."
+      ],
+      "examples": [
+        "A team builds a working agent demo that calls a few APIs and impresses stakeholders, but has no record of which tool calls were made, by whom, with what permissions, or why a particular action was taken \u2014 fine for a demo, disqualifying for production.",
+        "An agent with broad API keys or database credentials 'because it was faster to build the demo' becomes a serious liability the moment it's exposed to real customer data or financial systems, requiring a full re-architecture around scoped permissions.",
+        "Support and ops teams deploying LLM agents to take actions (refunds, ticket updates, code changes) find they cannot answer basic incident-response questions after something goes wrong \u2014 'what did the agent do and why' \u2014 because there's no structured trace, only a chat transcript.",
+        "Companies retrofitting agents built by hackathon-style prototyping teams into regulated environments (finance, healthcare) discover they need to bolt on access control, PII redaction, and audit logging after the fact, often at higher cost than building it in from the start."
+      ],
+      "angles": [
+        "The demo-to-production gap for agents mirrors the exact gap the observability world already solved for microservices a decade ago: the tools and instincts exist, they just haven't been applied to agents yet.",
+        "Access control, structured logging, and audit trails aren't 'extra security work' \u2014 they're the actual engineering work of making an agent production-grade; the reasoning/model part was the easy 20%.",
+        "A working demo and a production agent are different engineering problems with different requirements: the demo optimizes for 'does it work once, on stage,' while production optimizes for 'can I explain what it did, six months later, to an auditor.'",
+        "Treating agent actions like distributed system events (spans, traces, permissioned calls) rather than chat messages is the mental model shift needed to make agents auditable.",
+        "Companies that bake in logging, scoped access, and audit trails from day one move faster later, not slower \u2014 the same lesson learned from shipping observability-first microservices."
+      ],
+      "hook_candidates": [
+        "Your AI agent demo impressed the whole room. It also can't tell you what it did, to whom, or why.",
+        "Nobody asks 'who approved this?' during a demo. Everyone asks it in production.",
+        "The hardest part of shipping an AI agent was never the reasoning. It was the audit trail.",
+        "A demo agent and a production agent look identical in the pitch deck. They are not the same engineering problem.",
+        "Agentic AI has a dirty secret: most of them have no idea what they just did.",
+        "The AI industry is quietly relearning every lesson observability engineers learned about microservices a decade ago."
+      ]
+    },
+    {
+      "topic_title": "Apple sues OpenAI over alleged hardware trade-secret theft",
+      "stats": [
+        "Apple filed the lawsuit against OpenAI in federal court in Northern California, alleging trade secret theft and breach of contract (filed Friday, July 10, 2026).",
+        "The suit names OpenAI, two former Apple employees, and io Products (OpenAI's hardware unit) as defendants.",
+        "Apple's filing alleges misconduct 'at every level' of OpenAI's organization, describing a coordinated pattern to solicit confidential information from current and former Apple staff.",
+        "One specific allegation involves OpenAI/io allegedly misappropriating a confidential Apple 'metal-finishing technique' by misleading an Apple manufacturing partner.",
+        "OpenAI publicly pushed back on July 14, 2026, stating it is 'not aware of any evidence that this complaint has merit' while taking the allegations seriously."
+      ],
+      "examples": [
+        "Apple alleges OpenAI encouraged Apple employees to share proprietary information as OpenAI built its own consumer AI hardware device.",
+        "The lawsuit references a proprietary metal-finishing manufacturing technique Apple says was taken via a partner relationship.",
+        "io Products (OpenAI's hardware arm, formed from its acquisition of Jony Ive's io) is directly named as a defendant, tying design/industrial IP theft claims to Apple's core hardware moat.",
+        "Bloomberg reporting frames this as a case that could delay or disrupt OpenAI's first consumer hardware device before it even ships.",
+        "The case follows a broader pattern of high-profile Apple talent (hardware/design engineers) departing for OpenAI over the past year."
+      ],
+      "angles": [
+        "Software/model moats (weights, fine-tuning, RLHF techniques) are commoditizing fast \u2014 open weights, distillation, and rapid replication mean the real defensible IP is now physical: manufacturing processes, materials science, industrial design, and supply chain know-how.",
+        "This lawsuit is effectively Apple saying 'our real moat was never the software \u2014 it's 20 years of manufacturing trade secrets' (e.g., metal finishing) that a well-funded AI lab now wants to shortcut by hiring away talent.",
+        "OpenAI's move into hardware (via io/Jony Ive) signals that AI labs know model supremacy alone won't be durable \u2014 they need a device/form-factor moat too, which is why they're allegedly reaching into Apple's hardware IP rather than just building software.",
+        "Expect more of these hybrid IP battles (hardware + AI) as every major AI lab tries to vertically integrate into devices \u2014 talent poaching lawsuits become the new front line instead of API/model benchmarks.",
+        "For builders: if you're building an AI product, the durable differentiation increasingly lives in things that are hard to copy overnight \u2014 physical supply chains, proprietary hardware processes, and manufacturing relationships \u2014 not just your prompt or model choice."
+      ],
+      "hook_candidates": [
+        "Apple just sued OpenAI \u2014 not over a chatbot, but over a metal-finishing technique.",
+        "The AI moat war just moved from GPUs to factory floors.",
+        "OpenAI didn't just want your data. Apple says it wanted their manufacturing secrets too.",
+        "Everyone's worried about AI stealing jobs. Apple's lawsuit says OpenAI tried to steal its trade secrets instead.",
+        "Software moats are dead. This lawsuit proves the real battleground is now hardware.",
+        "When the world's best AI company needs to poach Apple engineers to build a device, what does that tell you about where the real moat is?",
+        "Apple's lawsuit against OpenAI isn't about AI at all \u2014 it's about who owns the future of hardware."
+      ]
+    }
+  ],
+  "hooks": [
+    {
+      "topic_title": "Gartner: 60% of engineering teams will need AI observability by 2028",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "18% to 60% by 2028. That's Gartner's forecast for AI observability adoption \u2014 and it matches almost exactly what I learned building distributed tracing across 8 microservices."
+        },
+        {
+          "type": "Provocative",
+          "text": "Most AI systems in production right now are flying blind, and the teams running them don't even know it yet."
+        },
+        {
+          "type": "Contrast",
+          "text": "Not a crash. Not an error. Just a confident, fluent, completely wrong answer \u2014 that's what AI failure actually looks like."
+        }
+      ]
+    },
+    {
+      "topic_title": "I built Cadence \u2014 a multi-agent LinkedIn content tool running on Claude, trained on my own voice and best-performing posts",
+      "hooks": []
+    },
+    {
+      "topic_title": "Entry-level software developer jobs down ~20% while AI engineer postings up 59%",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "Entry-level software developer postings are down 20% year-over-year. AI engineer postings are up 59%."
+        },
+        {
+          "type": "Provocative",
+          "text": "The junior software job market isn't dying. Your job title is."
+        },
+        {
+          "type": "Contrast",
+          "text": "Not fewer junior jobs. Different junior jobs."
+        }
+      ]
+    },
+    {
+      "topic_title": "Production AI agents are shifting from prototyping to secure, audited operation",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "Most enterprise AI agent pilots never reach production \u2014 and the top reason isn't the model. It's governance, access control, and audit gaps."
+        },
+        {
+          "type": "Provocative",
+          "text": "Agentic AI has a dirty secret: most of them have no idea what they just did."
+        },
+        {
+          "type": "Contrast",
+          "text": "A demo agent and a production agent look identical in the pitch deck. They are not the same engineering problem."
+        },
+        {
+          "type": "Specific moment",
+          "text": "Last week, an ops team asked their agent a simple question: 'what did you do to that customer's account, and why?' The only answer was a chat transcript."
+        }
+      ]
+    },
+    {
+      "topic_title": "Apple sues OpenAI over alleged hardware trade-secret theft",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "One lawsuit. Two former Apple employees. Three defendants \u2014 including OpenAI's own hardware unit."
+        },
+        {
+          "type": "Provocative",
+          "text": "Software moats are dead. Apple's lawsuit just proved the real battleground is metal, materials, and factory floors."
+        },
+        {
+          "type": "Admission + reversal",
+          "text": "I used to think AI's biggest moat was model weights. Then Apple sued OpenAI over a metal-finishing technique."
+        },
+        {
+          "type": "Contrast",
+          "text": "Not a fight over chatbots. A fight over who owns the factory secrets behind the next device."
+        },
+        {
+          "type": "Specific moment",
+          "text": "Friday, July 10, 2026: Apple walks into a federal courthouse in Northern California and accuses OpenAI of stealing its manufacturing secrets \u2014 not its code."
+        }
+      ]
+    }
+  ],
+  "selected_hooks": {
+    "Gartner: 60% of engineering teams will need AI observability by 2028": "18% to 60% by 2028. That's Gartner's forecast for AI observability adoption \u2014 and it matches almost exactly what I learned building distributed tracing across 8 microservices.",
+    "Production AI agents are shifting from prototyping to secure, audited operation": "Most enterprise AI agent pilots never reach production \u2014 and the top reason isn't the model. It's governance, access control, and audit gaps.",
+    "Apple sues OpenAI over alleged hardware trade-secret theft": "I used to think AI's biggest moat was model weights. Then Apple sued OpenAI over a metal-finishing technique.",
+    "Entry-level software developer jobs down ~20% while AI engineer postings up 59%": "The junior software job market isn't dying. Your job title is."
+  },
+  "drafts": [
+    {
+      "topic_title": "Apple sues OpenAI over alleged hardware trade-secret theft",
+      "pillar": "AI news & takes",
+      "hook": "I used to think AI's biggest moat was model weights. Then Apple sued OpenAI over a metal-finishing technique.",
+      "text": "I used to think AI's biggest moat was model weights. Then Apple sued OpenAI over a metal-finishing technique.\n\nApple filed suit this month \u2014 not over a chatbot, but over allegedly poaching its employees to extract manufacturing secrets for OpenAI's new hardware device. io Products, the unit born from the Jony Ive acquisition, is named directly.\n\nOne allegation stands out: OpenAI/io allegedly misled an Apple manufacturing partner to access a proprietary metal-finishing process. Not a prompt. Not a training trick. A factory-floor secret Apple has guarded for two decades.\n\nHere's my read: software moats are evaporating. Open weights, distillation, fine-tuning \u2014 anyone can close a model gap in months. So the labs building consumer hardware are learning what Apple already knew: real defensibility lives in things you can't scrape or fine-tune your way into. Materials science. Industrial design. Supply chain relationships built over years.\n\nOpenAI didn't need Apple's data. It needed Apple's factory-floor knowledge \u2014 because that's the part no amount of training gets you.\n\nFor anyone building AI products: your prompt isn't your moat. Your model choice isn't either. If a blog post can explain how to copy your product, so can your competitor.\n\nWhere do you think the next real moat in AI sits \u2014 hardware, data, or something else entirely?\n\n#AI #OpenAI #Apple #TechNews #ProductStrategy",
+      "word_count": 214
+    },
+    {
+      "topic_title": "Gartner: 60% of engineering teams will need AI observability by 2028",
+      "pillar": "Practical AI engineering",
+      "hook": "18% to 60% by 2028. That's Gartner's forecast for AI observability adoption \u2014 and it matches almost exactly what I learned building distributed tracing across 8 microservices.",
+      "text": "18% to 60% by 2028. That's Gartner's forecast for AI observability adoption \u2014 and it matches almost exactly what I learned building distributed tracing across 8 microservices.\n\nBefore that project, we had zero visibility into what an AI request actually cost, or how long it took once it crossed service boundaries. It worked in the demo. That told us nothing.\n\nThe moment concurrent requests, retries, and partial failures entered the picture, \"it worked\" stopped meaning anything.\n\nHere's what's different from normal backend debugging: when a regular service breaks, you get a stack trace. When an AI agent breaks, you often get a clean, confident, fluent answer that's just wrong. No error. No crash. Just a bad answer sitting in your logs looking fine.\n\nLogs don't catch that. You need spans for the model calls, the tool executions, the retrievals \u2014 layered on the same tracing you'd build for any microservice architecture.\n\nI don't think the 18%\u219260% jump is hype. It's teams admitting that most AI systems in production are being debugged blind, one confused Slack thread at a time.\n\nThe gap between a demo and a production AI system was never a model quality gap. It was an observability gap.\n\nIs your team instrumenting AI calls yet, or still finding out about failures from user complaints?\n\n#AIEngineering #Observability #DistributedTracing #MachineLearning #BuildingInPublic",
+      "word_count": 219
+    },
+    {
+      "topic_title": "Production AI agents are shifting from prototyping to secure, audited operation",
+      "pillar": "Practical AI engineering",
+      "hook": "Most enterprise AI agent pilots never reach production \u2014 and the top reason isn't the model. It's governance, access control, and audit gaps.",
+      "text": "Most enterprise AI agent pilots never reach production \u2014 and the top reason isn't the model. It's governance, access control, and audit gaps.\n\nI've seen this pattern up close building observability for AI systems in production.\n\nA demo agent optimizes for one thing: work once, on stage. It calls a few APIs, gets applause, ships a Slack message to leadership.\n\nA production agent has to answer a harder question months later: what did it do, to whom, with what permissions, and why.\n\nMost teams building the demo never architect for that second question. Broad API keys. No scoped permissions. A chat transcript instead of a structured trace.\n\nThat's fine \u2014 until the agent touches real customer data, issues a refund, or updates a production database. Then \"it worked in the demo\" stops being a defense.\n\n\u2192 Access control isn't security work bolted on later. It's the actual engineering.\n\u2192 Logging tool calls as spans, not chat messages, is what makes an agent debuggable six months from now.\n\u2192 Teams that build this in from day one ship faster later, not slower.\n\nThis is the exact gap distributed tracing solved for microservices a decade ago. The tools and instincts already exist \u2014 they just haven't been pointed at agents yet.\n\nThe model was never the hard part. The audit trail was.\n\nWhat's the biggest gap you've seen between an agent demo and an agent actually running in production?\n\n#AIEngineering #AgenticAI #Observability #ProductionAI #MLOps",
+      "word_count": 224,
+      "image_path": "/demo-visuals/868a6479-4db3-4e8e-a517-a8fdbaaf6f6a.png"
+    }
+  ],
+  "decisions": {
+    "Gartner: 60% of engineering teams will need AI observability by 2028": {
+      "decision": "approved"
+    },
+    "I built Cadence \u2014 a multi-agent LinkedIn content tool running on Claude, trained on my own voice and best-performing posts": {
+      "decision": "skipped"
+    },
+    "Apple sues OpenAI over alleged hardware trade-secret theft": {
+      "decision": "skipped"
+    },
+    "Production AI agents are shifting from prototyping to secure, audited operation": {
+      "decision": "approved"
+    },
+    "Entry-level software developer jobs down ~20% while AI engineer postings up 59%": {
+      "decision": "skipped"
+    }
+  },
+  "publish_results": {
+    "Gartner: 60% of engineering teams will need AI observability by 2028": {
+      "dry_run": false,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7485728387484012544/",
+      "output": "Posting to LinkedIn: 'Gartner: 60% of engineering teams will need AI observability by 2028'...\nPublished: https://www.linkedin.com/feed/update/urn:li:share:7485728387484012544/\nRESULT linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7485728387484012544/\n"
+    },
+    "Production AI agents are shifting from prototyping to secure, audited operation": {
+      "dry_run": false,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7486857093304672256/",
+      "output": "Posting to LinkedIn: 'Production AI agents are shifting from prototyping to secure, audited operation'...\nPublished: https://www.linkedin.com/feed/update/urn:li:share:7486857093304672256/\nRESULT linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7486857093304672256/\n"
+    }
+  },
+  "performance": {
+    "Gartner: 60% of engineering teams will need AI observability by 2028": {
+      "impressions": 326,
+      "reactions": 6,
+      "comments": 2,
+      "recorded_at": "2026-07-31T14:41:18.279Z"
+    },
+    "Production AI agents are shifting from prototyping to secure, audited operation": {
+      "impressions": 129,
+      "reactions": 4,
+      "recorded_at": "2026-07-31T14:40:56.367Z"
+    }
+  }
+}

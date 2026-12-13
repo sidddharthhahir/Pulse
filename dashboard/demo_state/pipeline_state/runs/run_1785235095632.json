@@ -1,0 +1,203 @@
+{
+  "id": "run_1785235095632",
+  "created_at": "2026-07-28T10:38:15.632Z",
+  "updated_at": "2026-07-31T14:41:38.181Z",
+  "status": "completed",
+  "ranked_topics": [
+    {
+      "rank": 1,
+      "title": "Someone discovered a hidden thing inside a product/system, stated matter-of-factly, no adjectives doing the work",
+      "source": "Your idea",
+      "pillar": "Building in public",
+      "format": "standard",
+      "angle": "Frame this around a real discovery from your own systems work, stated plainly: what was hidden, how it was found, what it cost. No hype, just the finding and the fix.",
+      "why_now": "Personal, specific, and differentiated \u2014 flat factual reveals of hidden system behavior consistently outperform generic takes because they read as real engineering, not commentary."
+    },
+    {
+      "rank": 2,
+      "title": "Government pre-approval for frontier model releases is now real",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "hot-topic",
+      "angle": "The headline reads as 'AI safety win,' but the real implication is that Washington now effectively gates when the most capable models reach the public \u2014 a structural shift in who controls AI release timing that most engineers haven't priced in yet. Unpack what pre-release review means for anyone building on top of frontier APIs.",
+      "why_now": "Breaking this week via executive order enforcement on Claude Fable 5 and GPT-5.6 \u2014 a genuine hot-topic with low competition on the 'builder' angle vs the safety-policy angle everyone else is taking."
+    },
+    {
+      "rank": 3,
+      "title": "Agent observability vs LLM observability \u2014 these are not the same problem",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "Most teams are still instrumenting agents like they instrument single LLM calls, missing multi-step failure modes. Give a firsthand opinion grounded in building distributed tracing for AI request cost/latency.",
+      "why_now": "Directly maps to your strongest, most specific story (production tracing work) \u2014 high differentiation since most posters on this topic haven't actually built the infra."
+    },
+    {
+      "rank": 4,
+      "title": "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "The industry conversation is moving from 'can agents code' to 'how much oversight do agents actually need' \u2014 connect this to real observability tradeoffs you've seen, not abstract theory.",
+      "why_now": "Trending in engineering discourse this week and pairs naturally with your observability pillar 3/4 combo, giving you a credible, non-generic angle."
+    },
+    {
+      "rank": 6,
+      "title": "Engineering majors are becoming 'big losers' in the new grad job market",
+      "source": "Research",
+      "pillar": "Breaking into AI",
+      "format": "standard",
+      "angle": "",
+      "why_now": "Timely Forbes piece this week."
+    },
+    {
+      "rank": 7,
+      "title": "Anthropic's $1.5B copyright settlement sets a quiet precedent",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "standard",
+      "angle": "Most takes frame this as 'AI company pays for stolen books.' The sharper read: it's a practical liability benchmark for training-data licensing across the whole industry without creating binding fair-use precedent.",
+      "why_now": "Recent court approval keeps this timely; nuanced legal/technical angle differentiates from surface-level outrage takes."
+    },
+    {
+      "rank": 8,
+      "title": "16 Nobel laureates warn on AI and jobs, same week Anthropic reverses a pricing decision in 24 hours",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "standard",
+      "angle": "Big-picture existential warnings landing the same week a major lab shows it can't even hold a pricing line for a day \u2014 a comment on the gap between AI's macro narrative and its messy week-to-week reality.",
+      "why_now": "Same-week juxtaposition from this week's news cycle gives a sharp, low-effort-to-write contrast post with strong engagement potential."
+    }
+  ],
+  "selected_topics": [
+    "Someone discovered a hidden thing inside a product/system, stated matter-of-factly, no adjectives doing the work",
+    "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents"
+  ],
+  "discarded_topics": [
+    "Agent observability vs LLM observability \u2014 these are not the same problem",
+    "Engineering majors are becoming 'big losers' in the new grad job market",
+    "Anthropic's $1.5B copyright settlement sets a quiet precedent",
+    "16 Nobel laureates warn on AI and jobs, same week Anthropic reverses a pricing decision in 24 hours"
+  ],
+  "research_briefs": [
+    {
+      "topic_title": "Someone discovered a hidden thing inside a product/system, stated matter-of-factly, no adjectives doing the work",
+      "stats": [
+        "Distributed tracing turns incident postmortems from guesswork into evidence: traces provide concrete evidence for root cause analysis, making postmortems more factual and less speculative",
+        "Technical debt in switch-case and conditional logic often hides silently \u2014 a function that started at 20 lines grows to 120, and duplicate logic spreads across files because nobody had time to refactor"
+      ],
+      "examples": [
+        "A microservices team comparing traces across service versions can spot a new error type (e.g., a NullPointerException that never appeared before) and trace it directly to the deployment that introduced it",
+        "Switch-statement abuse \u2014 long switch statements that could be replaced with polymorphism \u2014 is a well-documented code smell that hides duplicated or contradictory logic across branches",
+        "Distributed tracing surfacing a service silently retrying or double-processing a request, invisible until the trace spans were stitched together"
+      ],
+      "angles": [
+        "State the discovery like a lab note: system, symptom, hidden cause, fix, cost in time/money \u2014 zero adjectives",
+        "Contrast the assumption (what the team believed the system did) with the trace/log evidence of what it actually did",
+        "Quantify the cost: hours spent, number of services touched, how many customers affected, before naming the fix",
+        "End on the boring but true fix (one line, one config change) to reinforce the 'no hype' credibility"
+      ],
+      "hook_candidates": [],
+      "source_url": ""
+    },
+    {
+      "topic_title": "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents",
+      "stats": [
+        "A randomized trial by METR found experienced open source developers were 19% slower using early-2025 AI coding tools on real issues, despite believing they were 20% faster",
+        "As of 2026, 84% of developers use or plan to use AI coding tools, but only 29% trust the output, down from 40% in 2024 (Stack Overflow 2025 survey, n=49,000+)",
+        "OpenAI Codex alone has created over 400,000 PRs in open-source GitHub repositories in less than two months",
+        "A peer-reviewed study of 129,134 GitHub projects estimated coding-agent adoption at 15.85% to 22.6% in 2025, rising to 22.2%-28.66% by early 2026"
+      ],
+      "examples": [
+        "Autonomous coding agents like Devin operate in their own cloud environment with browser, terminal, and editor access, positioning them as full 'AI software engineers' rather than assistants",
+        "Layered quality-control patterns are emerging where agents self-flag uncertainties and AI-powered code reviewers check the output of other AI agents",
+        "The 2025 DORA Report shows AI adoption correlates positively with software delivery throughput, but stability findings complicate the picture \u2014 individual productivity gains don't always translate to organizational wins",
+        "Research on AI IDEs vs. autonomous agents found agents offer real velocity gains only in new-to-AI settings, while consistently raising complexity and warning levels \u2014 a speed vs. maintainability trade-off"
+      ],
+      "angles": [
+        "Trust in agent output is actually declining (40%\u219229%) even as adoption rises \u2014 the 'babysitting' instinct isn't paranoia, it's a rational response to a widening capability-trust gap",
+        "The METR finding that developers felt faster while actually being slower is the perfect observability hook: perceived autonomy and real reliability are two different metrics, and only telemetry (not vibes) can tell them apart",
+        "The real industry shift isn't 'trust vs. supervise' as a binary \u2014 it's moving oversight from constant babysitting to targeted, event-triggered observability (self-flagging, layered agent-reviewing-agent checks) that only kicks in when risk signals appear",
+        "Framing observability as a maturity curve: naive teams watch every agent action; sophisticated teams instrument for drift, complexity creep, and warning-level spikes, then let the agent run unsupervised in between",
+        "Connect to your pillar 3/4 combo: the real cost of blind trust isn't a broken build, it's the invisible maintainability debt that agents accumulate \u2014 which only shows up in observability data weeks later, not in the PR itself"
+      ],
+      "hook_candidates": [
+        "Developers felt 20% faster using AI coding agents. They were actually 19% slower. That gap is exactly why you can't stop watching your agent \u2014 you're just watching the wrong things.",
+        "84% of developers now use AI coding agents. Only 29% trust what those agents produce. We didn't solve the trust problem \u2014 we just started ignoring it.",
+        "Everyone's arguing about whether to 'trust' coding agents. Wrong question. The real question is: what are you actually instrumenting to know when trust is earned?",
+        "OpenAI's Codex has shipped 400,000+ PRs in two months. Nobody is reading all of them line-by-line. So what ARE the humans actually checking?",
+        "The industry keeps asking 'can agents code?' The better question, three years into this: how much oversight do they actually still need \u2014 and how do you measure that instead of guessing?"
+      ],
+      "source_url": ""
+    }
+  ],
+  "hooks": [
+    {
+      "topic_title": "Someone discovered a hidden thing inside a product/system, stated matter-of-factly, no adjectives doing the work",
+      "hooks": []
+    },
+    {
+      "topic_title": "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "Developers felt 20% faster using AI coding agents. A randomized trial found they were actually 19% slower.",
+          "recommended": false
+        },
+        {
+          "type": "Provocative",
+          "text": "Trust vs. supervise isn't the real choice you're making with your coding agent. Watching everything and watching nothing are both wrong.",
+          "recommended": false
+        },
+        {
+          "type": "Curiosity gap",
+          "text": "I stopped reading every commit my coding agent makes. I did not stop watching it \u2014 I just changed what I watch.",
+          "recommended": true,
+          "why": "It makes a concrete, personal claim and withholds the exact mechanism (what replaces line-by-line review), which is more click-worthy than a stat or a reframe because it promises a specific answer, not just a perspective."
+        }
+      ]
+    }
+  ],
+  "selected_hooks": {
+    "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents": "I stopped reading every commit my coding agent makes. I did not stop watching it \u2014 I just changed what I watch."
+  },
+  "drafts": [
+    {
+      "topic_title": "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents",
+      "pillar": "Practical AI engineering",
+      "hook": "I stopped reading every commit my coding agent makes. I did not stop watching it \u2014 I just changed what I watch.",
+      "text": "I stopped reading every commit my coding agent makes. I did not stop watching it \u2014 I just changed what I watch.\n\nFor months I read every diff. Every function. Every commit message.\n\nThat's not oversight. That's a second job.\n\nThen I saw the METR study. Experienced developers using AI tools were 19% slower on real issues. They believed they were 20% faster.\n\nThat gap is the whole problem. Perceived speed and actual reliability are different numbers. Vibes can't tell them apart. Only telemetry can.\n\nStack Overflow's 2025 survey backs this up. Trust in AI-generated code dropped from 40% to 29% in a year. Adoption climbed past 84% in the same window.\n\nMore people shipping agent code. Fewer people trusting it.\n\nThat's not paranoia. That's a rational response to a widening gap.\n\nSo I stopped watching every line. I started watching signals instead:\n\n\u2192 Complexity creep across PRs, not the diff in front of me\n\u2192 Warning-level spikes in CI, not commit messages\n\u2192 Agent self-flagged uncertainty, not my own read of the code\n\u2192 Drift from the original spec across sessions, not one commit\n\nNone of this is babysitting.\n\nIt's the same shift distributed tracing forced on microservices years ago. Stop watching every request. Start watching the traces that matter.\n\nThe teams still reading every commit aren't being careful. They're substituting attention for instrumentation.\n\nWhat's the first thing you'd instrument before trusting an agent to run unsupervised?\n\n#AIEngineering #CodingAgents #Observability #PracticalAI #SoftwareEngineering",
+      "word_count": 246,
+      "reasoning": {
+        "angle_why": "Built around the METR stat (felt 20% faster, actually 19% slower) because it's the sharpest observability hook in the brief \u2014 it proves perceived autonomy and real reliability are different metrics, which mirrors the exact tracing lesson from Siddharth's microservices work, then paired with the 40%\u219229% trust decline to justify why targeted signal-watching beats both blind trust and full babysitting.",
+        "edit_changes": [
+          "Split several 20+ word sentences (e.g. the Stack Overflow stat sentence, the 'more people shipping' line, the distributed tracing line) into shorter standalone lines to fix rhythm and pass the skim test",
+          "Cut redundant words ('across multiple sessions' to 'across sessions', trimmed connective tissue) since they added no meaning",
+          "Broke the 'more people are shipping... fewer people trust it' pairing into two short punchy lines instead of one flowing paragraph, matching the varied-rhythm rule"
+        ]
+      }
+    }
+  ],
+  "decisions": {
+    "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents": {
+      "decision": "approved",
+      "scheduled_at": "2026-07-29T09:59:00.000Z"
+    },
+    "Someone discovered a hidden thing inside a product/system, stated matter-of-factly, no adjectives doing the work": {
+      "decision": "skipped"
+    }
+  },
+  "publish_results": {
+    "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents": {
+      "dry_run": false,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7488171583853760512/",
+      "output": ""
+    }
+  },
+  "performance": {
+    "'Stop babysitting your coding agent' \u2014 the shift from supervising to trusting AI agents": {
+      "impressions": 130,
+      "reactions": 2,
+      "recorded_at": "2026-07-31T14:41:38.181Z"
+    }
+  }
+}

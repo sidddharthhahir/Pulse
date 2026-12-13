@@ -1,0 +1,15 @@
+{
+  "id": "sched_1785406500675",
+  "run_id": "run_1785405767833",
+  "topic_title": "Sonnet 5's new tokenizer may burn ~35% more tokens even as pricing looks similar",
+  "pillar": "AI news & takes",
+  "text": "We swapped in Sonnet 5, kept the same prompts, and our bill jumped \u2014 the rate card never changed.\n\n$3 per million input tokens. $15 per million output. Same as Sonnet 4.6, right there on the pricing page.\n\nBefore you call this a stealth price hike, consider why a lab touches a tokenizer at all. A better one usually means better handling of code, structured data, multilingual text. That's a real quality trade-off, not greed.\n\nBut here's the mechanism, straight from Anthropic's docs. The newer tokenizer \"may use up to 35% more tokens for the same fixed text.\" Same words in. More tokens counted. Same price per token. Bigger bill.\n\nThe problem isn't the tokenizer upgrade. It's that a cost increase got filed under a performance note.\n\nAnd it lands hardest in specific places:\n\u2192 Code and structured data take the heaviest hit\n\u2192 Non-English text inflates the most\n\u2192 Agentic loops compound it \u2014 a 30% bump per call turns into a much bigger bump across ten steps\n\nIntroductory pricing runs through August 31, 2026. It hides all of this for now.\n\nTeams benchmarking cost today are benchmarking a number that expires.\n\nThe honest release note is one line: expect 20 to 35% more tokens per request, price per token unchanged. Anthropic published the mechanism instead and let the math speak quietly.\n\nBenchmark scores measure quality per prompt. They don't measure tokens burned per prompt. That gap is where \"upgrade\" and \"cost increase\" become the same word.\n\nIf you're swapping models, are you tracing actual tokens-per-task, or trusting the rate card?\n\n#AIEngineering #Anthropic #LLM #ProductionAI #CostOptimization",
+  "scheduled_at": "2026-07-30T17:00:00.000Z",
+  "status": "published",
+  "created_at": "2026-07-30T10:15:00.675Z",
+  "publish_result": {
+    "dry_run": false,
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7488642887790804992/",
+    "output": ""
+  }
+}

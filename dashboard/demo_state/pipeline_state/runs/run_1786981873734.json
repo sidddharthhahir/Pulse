@@ -1,0 +1,219 @@
+{
+  "id": "run_1786981873734",
+  "created_at": "2026-08-17T15:51:13.734Z",
+  "updated_at": "2026-08-17T16:04:31.284Z",
+  "status": "completed",
+  "ranked_topics": [
+    {
+      "rank": 1,
+      "title": "AI pricing war: GPT-5.6 price cut, DeepSeek V4 Flash hike, Grok 4.6 launch \u2014 all in two weeks",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "Model pricing is the real competitive battlefield, not benchmarks \u2014 your LLM cost architecture from last month is already stale; practical implications for anyone shipping production LLM apps on a budget.",
+      "why_now": "Practical AI engineering is the user's best-performing pillar, and pricing shifted faster this fortnight than ever before \u2014 timely and numbers-driven, which fits the raw-number hook that's outperformed."
+    },
+    {
+      "rank": 2,
+      "title": "Grok 4.6's long-context pricing trap",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "How long-context pricing structures quietly blow up costs for RAG/agent pipelines if you're not watching token accounting \u2014 specific, cautionary lesson from someone who builds this infra.",
+      "why_now": "Pairs naturally with the pricing-war piece but stands alone as a concrete, specific engineering lesson \u2014 plays to the pillar and hook types that have actually worked."
+    },
+    {
+      "rank": 3,
+      "title": "One-person companies are the hottest trend right now.",
+      "source": "Your idea",
+      "pillar": "Building in public",
+      "format": "standard",
+      "angle": "Take a real stance on why solo-builder companies are surging now (AI tooling collapsing team-size requirements) and connect it to what you're personally building/dogfooding as a one-person-adjacent builder \u2014 a POV post with a clear CTA to follow the build.",
+      "why_now": "A hot, discussion-friendly trend the user picked themselves."
+    },
+    {
+      "rank": 4,
+      "title": "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "As an engineer based in Germany: transparency labeling and risk classification are becoming real engineering constraints, not legal footnotes \u2014 what actually changes in your LLM feature design if shipping in the EU.",
+      "why_now": "Directly relevant to a Berlin/Frankfurt-based engineer, plays to strongest-performing pillar, and gives specific, non-generic engineering detail rather than legal commentary."
+    },
+    {
+      "rank": 5,
+      "title": "Anthropic's mandatory AI content watermarking for EU Claude models",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "expose",
+      "angle": "Frame as a quiet compliance decision driven by the EU AI Act's transparency law, not a voluntary ethics move \u2014 what invisible watermarking actually changes for builders shipping EU-facing LLM products, and where the accountability gap remains.",
+      "why_now": "Fresh this week, ties naturally to the EU AI Act enforcement angle above (creates a mini-series), and the expose format differentiates from generic 'AI news' takes most creators post."
+    },
+    {
+      "rank": 6,
+      "title": "Jensen Huang's first-ever X post: warning against restricting open-weight AI models",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "hot-topic",
+      "angle": "Nvidia's business model depends on open-weight proliferation (more compute demand) \u2014 a skeptical take on when open-source advocacy from a chip vendor is genuine vs strategic self-interest.",
+      "why_now": "The required hot-topic slot; widely covered this week and gives room for a differentiated, skeptical POV rather than restating the news, fitting pillar 1's priority."
+    },
+    {
+      "rank": 7,
+      "title": "AI engineer is LinkedIn's #1 fastest-growing job title for 2026 \u2014 but nobody agrees what the title means",
+      "source": "Research",
+      "pillar": "Breaking into AI",
+      "format": "standard",
+      "angle": "From the inside as a working-student AI engineer: the title spans API-wrapper work to full backend/infra ownership.",
+      "why_now": "Directly relevant to the user's identity as a working-student AI engineer \u2014 strong story potential grounded in his own varied backend/infra/full-stack work."
+    },
+    {
+      "rank": 8,
+      "title": "Google's DeepMind reorg: Hassabis steps back, Jeff Dean leaves after 27 years",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "hot-topic",
+      "angle": "The real signal isn't an org-chart update \u2014 it's top research talent walking out to build their own venture, revealing where they think the next competitive edge actually lives.",
+      "why_now": "Big, widely-discussed story this week with a differentiated angle (talent-flight vs leadership-shuffle)."
+    }
+  ],
+  "selected_topics": [
+    "One-person companies are the hottest trend right now.",
+    "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack"
+  ],
+  "discarded_topics": [
+    "AI pricing war: GPT-5.6 price cut, DeepSeek V4 Flash hike, Grok 4.6 launch \u2014 all in two weeks",
+    "Grok 4.6's long-context pricing trap",
+    "Anthropic's mandatory AI content watermarking for EU Claude models",
+    "Jensen Huang's first-ever X post: warning against restricting open-weight AI models",
+    "AI engineer is LinkedIn's #1 fastest-growing job title for 2026 \u2014 but nobody agrees what the title means",
+    "Google's DeepMind reorg: Hassabis steps back, Jeff Dean leaves after 27 years"
+  ],
+  "research_briefs": [
+    {
+      "topic_title": "One-person companies are the hottest trend right now.",
+      "stats": [
+        "There are 29.8 million solopreneurs in the United States, together generating $1.7 trillion in revenue \u2014 about 6.8% of total economic output.",
+        "Midjourney hit roughly $200M ARR with about 11 employees, translating to roughly $18M revenue per employee.",
+        "Matthew Gallagher's Medvi generated $401 million in revenue in its first full year as a one-person company, with a trajectory reportedly pointing toward $1.8B.",
+        "A solo founder using AI can replace headcount with tool subscriptions costing roughly $200-$500 per month instead of payroll, office space, and management overhead.",
+        "Recent reporting frames a '61x revenue gap' between solo-founder companies and traditionally staffed startups as part of the case that this is a durable shift, not a pandemic-style blip."
+      ],
+      "examples": [
+        "Reporting from early August 2026 describes the first wave of 'solo unicorns' \u2014 one-person companies racing toward $1B valuations \u2014 breaking out fastest where AI removes the exact bottleneck that used to force founders to hire.",
+        "Jensen Huang reportedly said at GTC 2026 that NVIDIA internally runs very lean AI-augmented teams, reinforcing the broader industry narrative around small-team leverage.",
+        "Pieter Levels is repeatedly cited as the 'poster child' of the solo-builder model, running his portfolio on a lean stack (vanilla PHP, jQuery, SQLite) plus AI coding assistants.",
+        "A Forbes-style piece (published in the Apr 2026 window) pushes back on the trend, arguing a solo founder with AI tools can be efficient, but a small team of experienced professionals using AI as a resource can still outperform \u2014 a useful counterpoint for a POV post."
+      ],
+      "angles": [
+        "The real unlock isn't 'AI replaces people' \u2014 it's that AI collapses the coordination cost that used to force founders into hiring; team size was always a proxy for how much work one brain could physically ship.",
+        "Take the contrarian-adjacent stance: most 'one-person unicorn' stories are survivorship bias (Medvi, Midjourney) \u2014 but the more useful signal for an operator is the sub-$1M version: a solo builder shipping niche tools at speeds that used to require a 3-5 person team.",
+        "Push back gently on the counterpoint that teams beat solo even with AI \u2014 the real answer is 'solo-adjacent': one person as the strategic core, augmented by AI agents doing the work a team of 5 used to do, which is a different claim than 'no team ever helps.'",
+        "Use the $200-500/month tool-stack stat as the hook for 'here's literally what I'm running' \u2014 make the CTA about following the specific stack and decisions, not just the idea."
+      ],
+      "hook_candidates": [
+        "Solo founders hit $401M in year one now. Most of us don't need $401M \u2014 we need to know if AI can replace the 3 hires we can't afford yet.",
+        "The 'one-person unicorn' headlines are survivorship bias. The real story is smaller: what a solo builder can actually ship this month with today's AI tools."
+      ],
+      "source_url": ""
+    },
+    {
+      "topic_title": "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack",
+      "stats": [
+        "Article 50 transparency obligations became generally applicable and enforceable across the EU on 2 August 2026",
+        "Non-compliance with Article 50 exposes providers and deployers to fines of up to \u20ac15 million or 3% of worldwide annual turnover, whichever is higher",
+        "Generative AI systems already on the market before 2 August 2026 get a grace period only until 2 December 2026 to meet the machine-readable marking requirement under Article 50(2), per the AI Omnibus",
+        "High-risk obligations for stand-alone systems under Annex III (hiring, credit scoring, education, critical infrastructure) have been deferred to 2 December 2027 under the Omnibus regulation formally adopted as Regulation (EU) 2026/1744"
+      ],
+      "examples": [
+        "Providers must mark generative output in a machine-readable format detectable as AI-generated, e.g. C2PA-style signed metadata, per an engineering implementation checklist published for SaaS and AI agent builders",
+        "The transparency duties apply to any product that talks to users, generates images, audio, video or text, or scores emotions/biometrics \u2014 regardless of whether the system is classified as high-risk",
+        "One outlet reported the European Commission's final guidance was published July 20, 2026, giving companies running chatbots or generating AI content for EU audiences roughly 11 days to comply before enforcement began"
+      ],
+      "angles": [
+        "Transparency obligations under Article 50 apply independent of risk tier \u2014 even 'minimal risk' chatbots and content generators now carry hard disclosure and machine-readable marking requirements, which is a materially different scoping exercise than the high-risk/Annex III conversation most teams have been having",
+        "The practical engineering lift is less about model governance docs and more about pipeline plumbing: injecting disclosure UI/notices at the point of user interaction, embedding C2PA-style provenance metadata into generated text/image/audio/video output, and logging evidence of compliance",
+        "Deployers and providers have split obligations \u2014 providers build the disclosure and marking capability into the system, deployers are responsible for surfacing it to end users \u2014 so feature teams need to know which role they're playing per integration, especially when wrapping third-party APIs",
+        "The Dec 2 2026 grace period only covers the marking requirement for systems already live before Aug 2 \u2014 anything shipped or updated after that date needs to be compliant from day one, which changes release planning for teams currently mid-build",
+        "Fines up to \u20ac15M or 3% of global turnover put this in the same enforcement tier as GDPR, which should reframe it internally from 'legal will handle it' to 'this blocks the release checklist'"
+      ],
+      "hook_candidates": [
+        "Since August 2nd, every chatbot and content generator shipping into the EU has a legal deadline baked into its architecture \u2014 not its terms of service.",
+        "\u20ac15 million fines are now live for AI Act transparency violations \u2014 and the fix isn't a policy doc, it's a metadata layer.",
+        "If your LLM feature generates text, images, or audio for EU users, it now needs a machine-readable 'made by AI' tag baked into the output \u2014 here's what that actually means for your stack."
+      ],
+      "source_url": ""
+    }
+  ],
+  "hooks": [
+    {
+      "topic_title": "One-person companies are the hottest trend right now.",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "Midjourney: ~$200M ARR, 11 employees. Medvi: $401M in year one, 1 employee.",
+          "recommended": false
+        },
+        {
+          "type": "Provocative",
+          "text": "Team size was never about talent. It was always a proxy for how much work one brain could physically ship \u2014 and AI just broke that proxy.",
+          "recommended": false
+        }
+      ]
+    },
+    {
+      "topic_title": "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "\u20ac15 million fines for EU AI Act transparency violations are now live \u2014 and the fix isn't a policy doc, it's a metadata layer.",
+          "recommended": true,
+          "why": "Combines the user's best-performing hook type with a concrete stakes number, then bridges directly into the engineering angle so the curiosity is resolved by clicking, not guessing."
+        },
+        {
+          "type": "Curiosity gap",
+          "text": "Since August 2nd, every chatbot and content generator shipping into the EU has a new requirement baked into its output pipeline \u2014 not its terms of service.",
+          "recommended": false
+        }
+      ]
+    }
+  ],
+  "selected_hooks": {
+    "One-person companies are the hottest trend right now.": "Midjourney: ~$200M ARR, 11 employees. Medvi: $401M in year one, 1 employee.",
+    "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack": "Since August 2nd, every chatbot and content generator shipping into the EU has a new requirement baked into its output pipeline \u2014 not its terms of service."
+  },
+  "drafts": [
+    {
+      "topic_title": "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack",
+      "pillar": "Practical AI engineering",
+      "hook": "Since August 2nd, every chatbot and content generator shipping into the EU has a new requirement baked into its output pipeline \u2014 not its terms of service.",
+      "text": "Since August 2nd, every chatbot and content generator shipping into the EU has a new requirement baked into its output pipeline \u2014 not its terms of service.\n\nMost teams hear \"EU AI Act\" and think high-risk systems. Hiring tools, credit scoring, critical infrastructure.\n\nThat's Annex III. Deferred to December 2027.\n\nArticle 50 is different. It doesn't care about your risk tier.\n\nIf your product generates text, images, audio, video \u2014 or just talks to a user \u2014 it's in scope. Full stop.\n\nWhat actually changed on August 2nd:\n\n\u2192 Generative output needs machine-readable marking, detectable as AI-generated \u2014 signed metadata, not a footer disclaimer\n\u2192 Chatbots need disclosure at the point of interaction, not buried in a ToS page\n\u2192 Providers build the marking capability. Deployers surface it to users. Know which one you are.\n\nThere's a grace period. It's narrower than it sounds.\n\nSystems live before August 2nd have until December 2nd to add marking.\n\nAnything shipped or updated after August 2nd needs it from day one.\n\nFines run up to \u20ac15 million or 3% of global turnover. Same tier as GDPR.\n\nMy take: this stopped being a \"legal will handle it\" problem the moment it became a release blocker.\n\nIf your output pipeline doesn't emit provenance metadata, that's a sprint. Not a policy memo.\n\nIs your team treating this as a compliance document, or as a checklist item before your next deploy?\n\n#AIEngineering #EUAIAct #AICompliance #LLMOps #PracticalAI",
+      "word_count": 234,
+      "reasoning": {
+        "angle_why": "Built around the fact that Article 50 transparency duties apply regardless of risk tier, since that's the detail most engineers miss when they mentally file the AI Act under 'Annex III, not my problem' \u2014 it reframes the topic from legal footnote to an immediate pipeline change.",
+        "edit_changes": [
+          "Split the two longest sentences (Annex III intro, GDPR comparison, sprint/policy line) so none run past ~20 words",
+          "Removed redundant words ('that's', 'run') and tightened repeated phrasing for rhythm variety",
+          "Broke the 'provenance metadata... sprint, not a policy memo' sentence into two short punchy lines to close on a stronger beat",
+          "Confirmed arrow list already isolates the three parallel Article 50 changes \u2014 left structure intact since it passes the skim test"
+        ]
+      }
+    }
+  ],
+  "decisions": {
+    "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack": {
+      "decision": "approved"
+    },
+    "One-person companies are the hottest trend right now.": {
+      "decision": "skipped"
+    }
+  },
+  "publish_results": {
+    "The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack": {
+      "dry_run": false,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7495148540352970752/",
+      "output": "Posting to LinkedIn: 'The EU AI Act is now in full enforcement \u2014 and most builders haven't adjusted their stack'...\nPublished: https://www.linkedin.com/feed/update/urn:li:share:7495148540352970752/\nRESULT linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7495148540352970752/\n"
+    }
+  },
+  "performance": {}
+}

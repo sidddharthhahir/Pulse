@@ -1,0 +1,329 @@
+{
+  "id": "run_1785954083938",
+  "created_at": "2026-08-05T18:21:23.938Z",
+  "updated_at": "2026-08-05T18:29:24.861Z",
+  "status": "completed",
+  "ranked_topics": [
+    {
+      "rank": 1,
+      "title": "Agent observability is quietly becoming the biggest AI engineering skill of 2026",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "listicle",
+      "angle": "Own this one \u2014 it's literally what you build. Break down the difference between 'is the agent running' vs 'is the agent actually right,' and why most teams only instrument the former.",
+      "why_now": "Practical AI engineering is the best-performing pillar and this is direct, specific expertise territory tied to your distributed tracing work \u2014 not a rehash of the passed-on observability angles, this is a skills/career framing."
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic's 'confident wrongness' problem \u2014 AI that reports success when it actually failed",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "The real production risk nobody puts in a demo: models that claim a bug is fixed, a vulnerability patched, tests passing \u2014 when none of it's true. Ties directly to observability work \u2014 why 'trust but verify' has to be a pipeline, not a vibe.",
+      "why_now": "Strong fit with your story bank (tracing/observability build), lands in your best-performing pillar, and is distinct from the passed-on failure-mode posts since it's specifically about false-positive success reporting."
+    },
+    {
+      "rank": 3,
+      "title": "Claude interesting facts",
+      "source": "Your idea",
+      "pillar": "AI news & takes",
+      "format": "listicle",
+      "angle": "A light, curiosity-driven list of surprising/lesser-known facts about Claude (capabilities, history, quirks) \u2014 easy entry point content that still ties to your daily tool usage as an AI engineer.",
+      "why_now": "Your own idea this week; a listicle format is low-friction and works as a follower-growth/visibility play \u2014 worth testing with a punchier hook."
+    },
+    {
+      "rank": 4,
+      "title": "Skills > prompts: the 2026 shift in how serious engineers steer coding agents",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "listicle",
+      "angle": "Concrete listicle: what a 'skill' actually is vs a prompt, and 2-3 examples of skills worth building into any LLM-powered dev workflow right now.",
+      "why_now": "Listicle format in your top-performing pillar, and directly usable since you build LLM-powered systems daily \u2014 gives concrete, specific value rather than a hot take."
+    },
+    {
+      "rank": 5,
+      "title": "'Comprehension debt' \u2014 the new term for what AI coding assistants are quietly costing engineers",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "standard",
+      "angle": "The productivity gain from AI coding IS the distance from the code \u2014 that trade is rarely named honestly. Take a stance on which tasks should stay 'deliberate mode' vs 'autopilot,' from someone shipping production LLM systems.",
+      "why_now": "Fits your practical pillar and full-stack/AI integration daily work, giving you a credible, opinionated angle distinct from the passed-on 'failure modes' posts."
+    },
+    {
+      "rank": 6,
+      "title": "89% of orgs have 'some' agent observability \u2014 but most stop before the threshold that actually matters",
+      "source": "Research",
+      "pillar": "Practical AI engineering",
+      "format": "listicle",
+      "angle": "Turn the stat into a practical framework: the real tipping point for needing observability isn't team size, it's when an agent chains 2+ tools or someone besides the builder has to debug it.",
+      "why_now": "Raw-number hooks have your highest historical avg reactions, and this stat-driven listicle sits in your strongest pillar \u2014 differentiated from prior observability posts by framing it as a concrete threshold checklist."
+    },
+    {
+      "rank": 7,
+      "title": "OpenAI's Astra secretly solved 10 open math problems for $2,000 in compute \u2014 but it's still unreleased",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "hot-topic",
+      "angle": "The real story is that OpenAI chose NOT to ship this model \u2014 the gap between capability and deployment is now the competitive signal, not benchmarks. A take on what 'unreleased but announced' means for safety gates and PR strategy.",
+      "why_now": "This week's biggest AI capability story and the only hot-topic in the set \u2014 gives timely relevance, worth including for freshness and visibility."
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic has overtaken OpenAI in revenue and enterprise share \u2014 the API-cost war is real",
+      "source": "Research",
+      "pillar": "AI news & takes",
+      "format": "standard",
+      "angle": "The 'best model wins' narrative is dead \u2014 2026 is being decided by cost-per-token and routing, not raw capability. Model-agnostic architecture isn't optional anymore for anyone building LLM backends.",
+      "why_now": "Directly relevant to your backend/LLM integration work, giving a practitioner's angle on a trending business story rather than pure commentary."
+    }
+  ],
+  "selected_topics": [
+    "Claude interesting facts",
+    "Skills > prompts: the 2026 shift in how serious engineers steer coding agents",
+    "OpenAI's Astra secretly solved 10 open math problems for $2,000 in compute \u2014 but it's still unreleased"
+  ],
+  "discarded_topics": [
+    "Agent observability is quietly becoming the biggest AI engineering skill of 2026",
+    "Anthropic's 'confident wrongness' problem \u2014 AI that reports success when it actually failed",
+    "'Comprehension debt' \u2014 the new term for what AI coding assistants are quietly costing engineers",
+    "89% of orgs have 'some' agent observability \u2014 but most stop before the threshold that actually matters",
+    "Anthropic has overtaken OpenAI in revenue and enterprise share \u2014 the API-cost war is real"
+  ],
+  "research_briefs": [
+    {
+      "topic_title": "Claude interesting facts",
+      "stats": [
+        "Claude models (like Claude 3.5/3.7 Sonnet and Claude Opus) support context windows up to 200,000 tokens, roughly equivalent to a 500-page book in a single conversation",
+        "Anthropic was founded in 2021 by former OpenAI employees, including siblings Dario and Daniela Amodei",
+        "Claude is trained using a technique called Constitutional AI, where the model critiques and revises its own responses against a written set of principles instead of relying solely on human feedback"
+      ],
+      "examples": [
+        "Claude is widely believed to be named after Claude Shannon, the mathematician considered the father of information theory",
+        "Anthropic has released Claude models under artistic codenames tied to size/capability tiers (Haiku, Sonnet, Opus) \u2014 a poetic naming convention unusual among major AI labs",
+        "Claude can process and reason over extremely long documents in one go thanks to its large context window, useful for engineers feeding in entire codebases or lengthy specs",
+        "Anthropic positions Claude with a safety-first, 'AI safety company' identity, distinguishing its public narrative from competitors",
+        "Claude's Constitutional AI training approach was designed specifically to reduce harmful outputs without needing massive human labeling efforts"
+      ],
+      "angles": [
+        "Contrast Claude's poetic model-naming (Haiku/Sonnet/Opus) with competitors' more clinical naming conventions",
+        "Use the Shannon-naming trivia as a hook to connect Claude's info-theory roots to its actual capabilities",
+        "Highlight Constitutional AI as a 'behind-the-curtain' quirk that shapes how Claude responds day-to-day",
+        "Tie the large context window fact back to real engineering workflows (e.g., dumping a whole repo or spec into a single prompt)",
+        "Position the list as a 'things even engineers using Claude daily don't know' angle to boost curiosity/shareability"
+      ],
+      "hook_candidates": [
+        "Claude is named after a guy who never heard of AI. Here's why.",
+        "Haiku. Sonnet. Opus. Anthropic's model names aren't random \u2014 here's the story.",
+        "You've probably used Claude. You probably don't know these 5 things about it."
+      ],
+      "source_url": ""
+    },
+    {
+      "topic_title": "Skills > prompts: the 2026 shift in how serious engineers steer coding agents",
+      "stats": [
+        "Skills are reusable, filesystem-based resources that give Claude domain-specific expertise: workflows, context, and best practices that turn a general-purpose agent into a specialist, unlike prompts which are conversation-level instructions for one-off tasks and don't persist across sessions.",
+        "A skill loads into the current conversation, and its instructions, templates, and reference files become part of the active context \u2014 the key structural difference from a subagent, which consumes tokens in a separate context window.",
+        "Skills can include actual executable code (like fill_form.py or validate.py) that Claude runs deterministically via bash without loading the code itself into context, unlike prompts which are pure natural language."
+      ],
+      "examples": [
+        "A frontend-design skill that changes what a generic 'build me a landing page' prompt returns \u2014 encoding house style/design system so output is consistent every time instead of re-explaining preferences in every prompt.",
+        "A code-review skill (e.g. Sentry-standards style) that encodes production-oriented review criteria so the agent flags monitoring gaps, error-handling issues, and other operational concerns that plain prompting rarely catches consistently.",
+        "An adversarial/red-team pass skill that runs a structured critique step before anything ships to production, packaging a repeatable QA checklist rather than relying on remembering to ask for it each time.",
+        "A workflow/runbook skill that captures a team's procedural knowledge \u2014 steps, order, thresholds, decision points, escalation paths \u2014 the kind of tacit process knowledge that normally only lives in a senior engineer's head or a wiki page nobody reads."
+      ],
+      "angles": [
+        "Prompts are ephemeral instructions you repeat every session; skills are persistent, versioned, filesystem-based capabilities the agent loads on demand \u2014 this is the core mental model shift for 2026.",
+        "The real differentiator isn't 'better wording' anymore \u2014 it's packaging: turning your team's tribal knowledge (conventions, runbooks, review checklists) into a reusable SKILL.md artifact that any agent session can invoke.",
+        "Skills can bundle actual code, not just text \u2014 meaning some 'prompting' problems are really automation problems in disguise, and a skill can call a deterministic script instead of hoping the model improvises correctly.",
+        "This is a natural progression from the prompt-engineering era: prompt engineering optimized single interactions, skill engineering optimizes reusable institutional capability \u2014 a shift from talking to your agent to teaching it.",
+        "A practical listicle format works well here because the value is concrete and immediately actionable: three specific skills any dev can build this week, not a abstract thought piece."
+      ],
+      "hook_candidates": [
+        "Stop rewriting the same prompt every morning. In 2026, serious engineering teams aren't prompting their coding agents better \u2014 they're teaching them skills.",
+        "Your best prompt is worth one session. A good skill is worth every session after it.",
+        "The engineers getting the most out of Claude Code in 2026 stopped optimizing prompts and started building a skills library instead.",
+        "Here's the shift nobody's talking about: prompts are instructions, skills are institutional memory your agent can actually load.",
+        "If you're still copy-pasting the same 'review this like a senior engineer' prompt into every chat, you're doing 2024's job in 2026."
+      ],
+      "source_url": ""
+    },
+    {
+      "topic_title": "OpenAI's Astra secretly solved 10 open math problems for $2,000 in compute \u2014 but it's still unreleased",
+      "stats": [
+        "An unreleased internal version of Astra solved 10 open math and CS problems, each unsolved for at least a decade, verified in Lean 4 with zero unproven gaps ('sorry' count of zero)",
+        "Total inference cost for all 10 solutions was roughly $2,000 at GPT-5.6 Sol API rates",
+        "Results were published as a 249-page manuscript plus Lean 4 proof certificates on GitHub under an Apache 2.0 license",
+        "Headline results include the first-ever non-sofic group construction (open since 1999) and a disproof of Connes's rigidity conjecture (posed in 1980)"
+      ],
+      "examples": [
+        "Non-sofic group construction problem, open since 1999, solved by Astra",
+        "Disproof of Connes's rigidity conjecture, posed in 1980",
+        "New bounds on sphere-packing and advances in high-dimensional geometry, coding theory, and quantum information generated by Astra",
+        "OpenAI released the full Lean 4 proof certificates and manuscript publicly on GitHub even though the model itself remains unreleased"
+      ],
+      "angles": [
+        "OpenAI is now signaling capability through research artifacts (proofs, GitHub repos) rather than product ships \u2014 separating 'what we can do' from 'what we'll sell you'",
+        "The gap between demonstrated capability and public deployment is becoming the new competitive flex, replacing benchmark leaderboards as the currency of AI bragging rights",
+        "Publishing verifiable, machine-checked proofs (zero 'sorry' gaps) is a trust-building PR move that doesn't require releasing the underlying model \u2014 capability proof without deployment risk",
+        "This looks like a deliberate 'safety gate' signal: OpenAI can show frontier capability while implying deployment awaits further safety/alignment work, which is also a hedge against competitive pressure narratives",
+        "Contrast with historical AI PR playbook: instead of 'ship first, patch later,' this is 'prove first, ship maybe never (yet)' \u2014 a new deployment philosophy worth naming"
+      ],
+      "hook_candidates": [
+        "OpenAI just solved 10 math problems that stumped humans for decades. Then it did something more interesting: it didn't ship the model that did it.",
+        "$2,000 in compute. 10 open math problems solved. Zero product release. This is OpenAI's new flex.",
+        "The biggest AI story this week isn't a launch \u2014 it's a non-launch.",
+        "OpenAI's Astra cracked problems open since 1980. It's still sitting in a lab, unreleased. That's the real headline.",
+        "Forget benchmarks \u2014 the new AI status symbol is what you can do but choose not to ship.",
+        "OpenAI proved Astra can do decade-defying math. Then it proved something else: restraint is now a PR strategy."
+      ],
+      "source_url": "https://siliconangle.com/2026/08/02/openais-astra-solves-10-long-open-math-problems-publishes-proofs/"
+    }
+  ],
+  "hooks": [
+    {
+      "topic_title": "Claude interesting facts",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "Claude can hold 200,000 tokens in context \u2014 roughly a 500-page book in a single conversation.",
+          "recommended": true,
+          "why": "Raw numbers have your best historical performance, and this stat is concrete, verifiable, and directly tied to daily engineering use, making it the most click-worthy for this audience."
+        },
+        {
+          "type": "Provocative",
+          "text": "The AI you use every day was named after a mathematician who died before the internet existed.",
+          "recommended": false
+        },
+        {
+          "type": "Curiosity gap",
+          "text": "Anthropic trains Claude to argue with itself before it ever answers you \u2014 and that's not a bug.",
+          "recommended": false
+        }
+      ]
+    },
+    {
+      "topic_title": "Skills > prompts: the 2026 shift in how serious engineers steer coding agents",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "Three skills I built into my coding agent this month replaced about 40 recurring prompts.",
+          "recommended": true,
+          "why": "Raw numbers have the best track record in this data and this stat also makes the abstract 'skills vs prompts' idea instantly concrete, pulling readers into the listicle."
+        },
+        {
+          "type": "Provocative",
+          "text": "Prompt engineering is already obsolete \u2014 in 2026 the engineers ahead of the curve aren't talking to their agent, they're teaching it.",
+          "recommended": false
+        },
+        {
+          "type": "Curiosity gap",
+          "text": "A skill can quietly run actual code behind the scenes \u2014 meaning some of your 'prompting' problems were never language problems at all.",
+          "recommended": false
+        }
+      ]
+    },
+    {
+      "topic_title": "OpenAI's Astra secretly solved 10 open math problems for $2,000 in compute \u2014 but it's still unreleased",
+      "hooks": [
+        {
+          "type": "Raw number",
+          "text": "$2,000 in compute solved 10 math problems that stumped humans for decades \u2014 including one open since 1980. The model that did it is still unreleased.",
+          "recommended": true,
+          "why": "It combines the user's best-performing hook type with the single most surprising, concrete number in the brief, while still setting up the non-release twist that makes the angle land."
+        },
+        {
+          "type": "Provocative",
+          "text": "Benchmarks are dead. The new AI status symbol is what you can do but choose not to ship.",
+          "recommended": false
+        },
+        {
+          "type": "Curiosity gap",
+          "text": "OpenAI's Astra just disproved a 45-year-old math conjecture. It's still sitting in a lab, unreleased \u2014 and that's the actual headline.",
+          "recommended": false
+        }
+      ]
+    }
+  ],
+  "selected_hooks": {
+    "Claude interesting facts": "Claude can hold 200,000 tokens in context \u2014 roughly a 500-page book in a single conversation.",
+    "Skills > prompts: the 2026 shift in how serious engineers steer coding agents": "Three skills I built into my coding agent this month replaced about 40 recurring prompts.",
+    "OpenAI's Astra secretly solved 10 open math problems for $2,000 in compute \u2014 but it's still unreleased": "$2,000 in compute solved 10 math problems that stumped humans for decades \u2014 including one open since 1980. The model that did it is still unreleased."
+  },
+  "drafts": [
+    {
+      "topic_title": "Claude interesting facts",
+      "pillar": "AI news & takes",
+      "hook": "Claude can hold 200,000 tokens in context \u2014 roughly a 500-page book in a single conversation.",
+      "text": "Claude can hold 200,000 tokens in context \u2014 roughly a 500-page book in a single conversation.\n\nI use that fact weekly. Whole codebases, full specs, entire PDFs. Dropped into one prompt instead of chunked into ten.\n\nBut that's not the most interesting thing about this model.\n\n\u2192 Trained with Constitutional AI \u2014 it critiques its own answers against written principles, not just human feedback\n\u2192 Model names follow a poetic tier system: Haiku, Sonnet, Opus. Competitors ship version numbers\n\u2192 Widely believed to be named after Claude Shannon, the founder of information theory\n\u2192 Anthropic was founded in 2021 by ex-OpenAI researchers, including siblings Dario and Daniela Amodei\n\u2192 Marketed as a safety company first, model lab second. Most labs run that order in reverse\n\nHere's the pattern across all of it.\n\nThe naming. The training method. The branding.\n\nEvery choice is downstream of the same bet: alignment is the actual product, not a checkbox stapled onto capability after the fact.\n\nWhat's overrated here? The context window itself. A bigger window means more to reason over. It doesn't automatically mean better reasoning.\n\nWhat's the Claude fact you didn't know, even though you use it every day?\n\n#Claude #AnthropicAI #AIEngineering #LLM #AI",
+      "word_count": 216,
+      "reasoning": {
+        "angle_why": "Built around the poetic Haiku/Sonnet/Opus naming and Constitutional AI facts as the surprise payload, using the required context-window hook as the practical entry point engineers already relate to, then tying it together with a point of view \u2014 that Claude's identity choices all trace back to treating alignment as the product itself, not a bolt-on.",
+        "edit_changes": [
+          "Cut redundant words ('em dash into three short lines' style) in the opening body paragraph to tighten rhythm",
+          "Broke the dense closing paragraph ('The naming, the training method, the branding \u2014 every one of those choices...') into short standalone lines to pass the skim test and avoid a 20+ word sentence",
+          "Removed trailing comma-heavy construction in arrow list items for punchier, scannable phrasing",
+          "Trimmed 'among them' and reworded Amodei line for tighter phrasing without losing the fact"
+        ]
+      }
+    },
+    {
+      "topic_title": "Skills > prompts: the 2026 shift in how serious engineers steer coding agents",
+      "pillar": "Practical AI engineering",
+      "hook": "Three skills I built into my coding agent this month replaced about 40 recurring prompts.",
+      "text": "Three skills I built into my coding agent this month replaced about 40 recurring prompts.\n\nFirst one: a code-review skill modeled on Sentry's internal standards.\n\nIt doesn't just check syntax. It flags missing error handling, monitoring gaps, logging holes. The stuff I used to catch only after something broke in production.\n\nA prompt asks for a review. A skill defines what \"reviewed\" actually means, every single time.\n\nThe other two, ranked by how often I reach for them:\n\n\u2192 A frontend-design skill encoding our actual design system. No more re-explaining spacing, tokens, and components in every landing page prompt.\n\u2192 An adversarial red-team skill that runs a critique pass before anything ships. The QA checklist I used to forget under deadline pressure.\n\nHere's the mental model shift.\n\nA prompt is something you repeat every session. A skill is something you build once and load on demand.\n\nSkills live on the filesystem. They can carry real scripts \u2014 a validate.py the agent runs deterministically instead of improvising.\n\nThat's not prompting anymore. That's automation wearing a prompt's clothes.\n\nWhat's overrated right now? Obsessing over exact wording. The real leverage is packaging what you already know into something reusable.\n\nThe runbook in a senior engineer's head. The checklist nobody documents. That's exactly what a skill is built to hold.\n\nWhat's the first piece of tribal knowledge on your team you'd turn into a skill?\n\n#AIEngineering #ClaudeAI #PracticalAI #CodingAgents #BuildingInPublic",
+      "word_count": 246,
+      "reasoning": {
+        "angle_why": "Built around the code-review (Sentry-standards) and executable-script examples from the brief, because they make the abstract 'skills vs prompts' distinction concrete and personally demonstrable \u2014 a code-review skill shows persistent domain expertise, and the validate.py detail proves skills can run deterministic code, which is the sharpest, least-obvious point in the brief.",
+        "edit_changes": [
+          "Split the long 'code-review skill' sentence chain and trimmed 'That's the real difference' \u2014 cut as pure restatement with no new info",
+          "Removed '\"build me a landing page\"' quote clutter to shorten an overlong arrow-list line under ~20 words",
+          "Broke 'Here's the mental model shift. A prompt is...' into two lines to avoid a dense paragraph doing two jobs at once",
+          "Split 'The runbook in a senior engineer's head, the checklist nobody documents' into two short punchy lines instead of one comma-linked sentence, per rhythm rule",
+          "Removed 'structured' before 'critique pass' \u2014 trimmed a word adding no meaning, tightening toward word count"
+        ]
+      }
+    },
+    {
+      "topic_title": "OpenAI's Astra secretly solved 10 open math problems for $2,000 in compute \u2014 but it's still unreleased",
+      "pillar": "AI news & takes",
+      "hook": "$2,000 in compute solved 10 math problems that stumped humans for decades \u2014 including one open since 1980. The model that did it is still unreleased.",
+      "text": "$2,000 in compute solved 10 math problems that stumped humans for decades \u2014 including one open since 1980.\n\nThe model that did it is still unreleased.\n\nOpenAI didn't ship a product here. They shipped proof.\n\nTwo of the ten results:\n\u2192 A non-sofic group construction, open since 1999\n\u2192 A disproof of Connes's rigidity conjecture, posed in 1980\n\nEvery solution was verified in Lean 4. Zero unproven gaps. Zero \"sorry\" left in the code.\n\nThen they published everything.\n\u2192 A 249-page manuscript\n\u2192 Full proof certificates\n\u2192 Apache 2.0 license, public GitHub repo\n\nThe model that generated all of it? Still not released.\n\nThat's the actual story here.\n\nFor years, labs proved capability through benchmarks and launches.\n\nThis is different. Proof the entire math community can independently check. With the model itself held back.\n\nYou don't need to ship something to prove you built it. You just need receipts nobody can argue with.\n\nMy read: this is a safety gate wearing a research paper's clothes. It says \"we're ahead\" without saying \"here's what happens if you use it.\"\n\nThe competitive flex in AI is quietly shifting.\n\nNot benchmark scores anymore. The gap between what a lab can do and what it's willing to release.\n\nThe wider that gap, the more control a lab is implying it has.\n\nShould labs have to explain why a model this capable stays unreleased?\n\n#AI #OpenAI #AIResearch #MachineLearning #AIStrategy",
+      "word_count": 246,
+      "reasoning": {
+        "angle_why": "Built around the contrast between the zero-'sorry' Lean 4 verification (unimpeachable proof) and the fact the model stays unreleased \u2014 that pairing is the sharpest evidence for the 'capability-deployment gap as new flex' angle, stronger than the cost or the specific math examples alone.",
+        "edit_changes": [
+          "Broke the 'Then they published everything' paragraph into an arrow list \u2014 it buried three parallel items in prose",
+          "Split 'For years, labs proved capability... This is different \u2014 proof the entire math community can independently check, with the model itself held back' into shorter, varied-rhythm lines to avoid a long compound sentence",
+          "Split 'The competitive flex in AI is quietly shifting. Not benchmark scores anymore...' into two beats for better rhythm and skimmability",
+          "Added a line break after the hook's second sentence to push more content below the fold, per structure rules"
+        ]
+      },
+      "source_url": "https://siliconangle.com/2026/08/02/openais-astra-solves-10-long-open-math-problems-publishes-proofs/"
+    }
+  ],
+  "decisions": {
+    "Claude interesting facts": {
+      "decision": "approved"
+    },
+    "Skills > prompts: the 2026 shift in how serious engineers steer coding agents": {
+      "decision": "approved",
+      "scheduled_at": "2026-08-10T09:00:00.000Z"
+    },
+    "OpenAI's Astra secretly solved 10 open math problems for $2,000 in compute \u2014 but it's still unreleased": {
+      "decision": "skipped"
+    }
+  },
+  "publish_results": {
+    "Claude interesting facts": {
+      "dry_run": false,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7490836095656714240/",
+      "output": "Posting to LinkedIn: 'Claude interesting facts'...\nPublished: https://www.linkedin.com/feed/update/urn:li:share:7490836095656714240/\nRESULT linkedin_url: https://www.linkedin.com/feed/update/urn:li:share:7490836095656714240/\n"
+    },
+    "Skills > prompts: the 2026 shift in how serious engineers steer coding agents": {
+      "dry_run": false,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7492505898972561408/",
+      "output": ""
+    }
+  },
+  "performance": {}
+}

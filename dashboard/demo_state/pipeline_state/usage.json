@@ -1,0 +1,26 @@
+{
+  "2026-07": {
+    "input_tokens": 98518,
+    "output_tokens": 132966,
+    "cache_read_input_tokens": 1211509,
+    "cache_creation_input_tokens": 519811,
+    "web_search_requests": 105,
+    "calls": 85
+  },
+  "2026-08": {
+    "input_tokens": 75437,
+    "output_tokens": 71705,
+    "cache_read_input_tokens": 457024,
+    "cache_creation_input_tokens": 310187,
+    "web_search_requests": 45,
+    "calls": 46
+  },
+  "2026-09": {
+    "input_tokens": 4347,
+    "output_tokens": 8090,
+    "cache_read_input_tokens": 92398,
+    "cache_creation_input_tokens": 64364,
+    "web_search_requests": 11,
+    "calls": 6
+  }
+}

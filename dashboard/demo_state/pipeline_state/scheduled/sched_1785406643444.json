@@ -1,0 +1,15 @@
+{
+  "id": "sched_1785406643444",
+  "run_id": "run_1785405767833",
+  "topic_title": "Context engineering is replacing prompt engineering as the real skill",
+  "pillar": "Practical AI engineering",
+  "text": "Prompt engineering optimizes a sentence. Context engineering optimizes a pipeline \u2014 and only one of those still matters in 2026.\n\nLast month I debugged an LLM output that looked like a prompt bug.\n\nA support agent kept forgetting a customer's account details. It had already been told, three turns earlier.\n\nI rewrote the system prompt five different ways.\n\nSame failure, every time.\n\nSo I stopped touching the prompt. I looked upstream, at what was actually feeding the model.\n\nThat's where the real problem was:\n\n\u2192 Chunk size was splitting the customer record mid-sentence\n\u2192 Session memory was summarizing away the exact field the model needed later\n\u2192 The re-ranker kept pushing a stale embedding above the current one\n\nNone of that is a prompting problem. That's a pipeline problem.\n\nI didn't change one word of the prompt. I fixed retrieval, ranking, memory summarization.\n\nOutput was correct on the next run.\n\nGartner is reportedly telling AI leaders that context engineering is in and prompt engineering is out. I'd say it stronger.\n\nPrompt engineering was never really its own skill. It's phrasing.\n\nContext engineering is what gets retrieved, ranked, summarized, and dropped before the model sees a single token.\n\nThat's backend work, not chat-better work.\n\nAnd as context windows keep growing, the hard question stops being \"can we fit it in.\"\n\nIt becomes \"should we.\"\n\nNext time your model gives a confidently wrong answer \u2014 do you check the prompt first, or the pipeline?\n\n#AIEngineering #ContextEngineering #RAG #LLM #PracticalAI",
+  "scheduled_at": "2026-07-31T09:00:00.000Z",
+  "status": "published",
+  "created_at": "2026-07-30T10:17:23.444Z",
+  "publish_result": {
+    "dry_run": false,
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7488883342273200129/",
+    "output": ""
+  }
+}
