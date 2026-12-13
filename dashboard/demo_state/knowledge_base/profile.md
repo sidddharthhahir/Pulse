@@ -3,7 +3,7 @@
 > This file is written by `/setup`. Every agent reads this first. Edit it anytime.
 
 ## Identity
-Siddharth Ahir — AI Engineer (working student), Berlin, Germany. Currently at Firmway GmbH (Frankfurt-based supply chain intelligence company), pursuing an MSc in Data Science.
+Siddharth Ahir — AI Engineer, Berlin, Germany. Previously AI Engineer (working student) at Firmway GmbH, a Frankfurt-based supply chain intelligence company. Now pursuing an MSc in Data Science.
 
 ## What you do
 AI Engineer building LLM-powered backend systems, full-stack apps, and production observability infrastructure. Works across backend, frontend, and AI integration.
