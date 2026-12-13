@@ -18,7 +18,7 @@ dashboard/tsconfig.tsbuildinfo
 
 # Runtime data — your run history, drafts, schedule, and usage stats.
 # Personal to your machine; a fresh clone starts with none of this.
-pipeline_state/
+/pipeline_state/
 
 # Your personal setup facts (name, email, resume, LinkedIn URL) — used once
 # to bootstrap the Knowledge page, never meant to be shared or committed.

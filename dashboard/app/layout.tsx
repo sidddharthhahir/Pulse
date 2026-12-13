@@ -16,7 +16,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
       <body className="terminal-texture font-sans flex min-h-screen">
         <Sidebar />
-        <main className="flex-1 px-14 py-12 max-w-[980px]">{children}</main>
+        <main className="flex-1 px-14 py-12 max-w-[980px]">
+          {process.env.PULSE_DEMO === "1" && (
+            <div className="mb-8 rounded-md border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-amber-200">
+              Read-only demo: these are real runs from my own use of Pulse. Nothing can be run or posted from here.
+            </div>
+          )}
+          {children}
+        </main>
       </body>
     </html>
   );

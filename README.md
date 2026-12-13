@@ -76,3 +76,17 @@ Contributions are welcome. Open an issue to discuss changes, then submit a focus
 ## License / Contact
 
 Licensed under [MIT](LICENSE). For usage or collaboration inquiries, contact the repository owner: @sidddharthhahir.
+
+## Read-only public demo (portfolio)
+
+`PULSE_DEMO=1` turns the dashboard into a read-only showcase: it reads a
+curated copy of real runs from `dashboard/demo_state/` instead of your live
+`pipeline_state/`, shows a "read-only demo" banner, and `dashboard/middleware.ts`
+refuses every write, every Claude call and every publish. Nothing local changes
+unless the variable is set.
+
+1. On your machine: `python3 scripts/export_demo.py` (or `--runs ID1,ID2`,
+   `--no-profile`). Review `dashboard/demo_state/` — it becomes public — then commit it.
+2. On Vercel (free Hobby plan): import the repo, set **Root Directory** to
+   `dashboard`, add the environment variable `PULSE_DEMO=1`, deploy.
+   No `ANTHROPIC_API_KEY` and no LinkedIn token are needed or wanted there.

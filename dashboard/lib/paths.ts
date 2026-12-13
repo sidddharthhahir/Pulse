@@ -3,8 +3,15 @@ import path from "path";
 // Next.js runs with cwd = dashboard/, so the repo root is one level up.
 export const REPO_ROOT = path.join(process.cwd(), "..");
 
-export const KB_DIR = path.join(REPO_ROOT, "knowledge_base");
-export const PIPELINE_STATE_DIR = path.join(REPO_ROOT, "pipeline_state");
+// Read-only public demo (PULSE_DEMO=1, e.g. on Vercel): reads a curated copy
+// of real runs from dashboard/demo_state/ instead of your live data, and
+// middleware.ts refuses every write. Fill demo_state/ with
+// scripts/export_demo.py. Off by default: nothing changes locally.
+export const DEMO = process.env.PULSE_DEMO === "1";
+export const DEMO_DIR = path.join(process.cwd(), "demo_state");
+
+export const KB_DIR = DEMO ? path.join(DEMO_DIR, "knowledge_base") : path.join(REPO_ROOT, "knowledge_base");
+export const PIPELINE_STATE_DIR = DEMO ? path.join(DEMO_DIR, "pipeline_state") : path.join(REPO_ROOT, "pipeline_state");
 export const RUNS_DIR = path.join(PIPELINE_STATE_DIR, "runs");
 export const RUN_USAGE_DIR = path.join(PIPELINE_STATE_DIR, "run_usage");
 export const SCHEDULED_DIR = path.join(PIPELINE_STATE_DIR, "scheduled");
