@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 import Link from "next/link";
 import { listRuns } from "@/lib/runs";
 import { listScheduled } from "@/lib/scheduled";
-import { getCurrentMonthUsage, estimateCostUsd } from "@/lib/usage";
+import { getCurrentMonthUsage, estimateCostUsd, getRunUsage } from "@/lib/usage";
 import { readKb, parsePillars } from "@/lib/knowledge-base";
 import { getTokenMeta, daysRemaining } from "@/lib/linkedin-token";
 import { getBestPostingTime } from "@/lib/analytics";
@@ -35,7 +35,9 @@ export default async function DashboardPage() {
   ]);
   const latest = runs[0];
 
-  const monthKey = new Date().toISOString().slice(0, 7);
+  // The public demo shows a fixed set of past runs, so "this month" would
+  // always read zero there. In demo mode every count covers all shown runs.
+  const monthKey = DEMO ? "" : new Date().toISOString().slice(0, 7);
   const postsThisMonth = runs
     .filter((r) => r.created_at.startsWith(monthKey))
     .reduce((n, r) => n + Object.values(r.publish_results).filter((p) => !p.dry_run).length, 0);
@@ -67,6 +69,20 @@ export default async function DashboardPage() {
   const spend = usage ? estimateCostUsd(usage) : null;
 
   const nextScheduled = scheduled.find((p) => p.status === "pending");
+
+  // Demo only: all-time totals for the cards that are monthly elsewhere.
+  const publishedTitles = new Set<string>();
+  for (const r of runs)
+    for (const [t, p] of Object.entries(r.publish_results)) if (!p.dry_run) publishedTitles.add(t);
+  for (const p of scheduled)
+    if (p.status === "published" && !p.publish_result?.dry_run) publishedTitles.add(p.topic_title);
+  const runUsages = DEMO ? await Promise.all(runs.map((r) => getRunUsage(r.id))) : [];
+  const runCosts = runUsages.filter((u): u is NonNullable<typeof u> => u != null).map(estimateCostUsd);
+  const totalRunCost = runCosts.reduce((a, b) => a + b, 0);
+  const monthLabel = (iso: string) => new Date(iso).toLocaleString("en", { month: "short", year: "numeric" });
+  const runSpan = runs.length
+    ? `${monthLabel(runs[runs.length - 1].created_at)} – ${monthLabel(runs[0].created_at)}`
+    : "";
 
   // The public demo leaves some skipped drafts out of its data. Their decisions
   // are still recorded, so count from those there to keep run totals true.
@@ -151,10 +167,12 @@ export default async function DashboardPage() {
           href="/drafts"
           className="panel-outline px-6 py-5 no-underline hover:no-underline transition-colors block"
         >
-          <div className="mono-label mb-3">Posts this month</div>
-          <div className="font-mono text-[28px] font-semibold text-term-text">{postsThisMonth}</div>
+          <div className="mono-label mb-3">{DEMO ? "Posts published" : "Posts this month"}</div>
+          <div className="font-mono text-[28px] font-semibold text-term-text">{DEMO ? publishedTitles.size : postsThisMonth}</div>
           <div className="text-[13px] text-term-dim mt-1">
-            {lastPublishedAt != null ? `last published ${daysAgoLabel(lastPublishedAt)}` : "published to LinkedIn"}
+            {DEMO
+              ? "to LinkedIn, each approved by hand"
+              : lastPublishedAt != null ? `last published ${daysAgoLabel(lastPublishedAt)}` : "published to LinkedIn"}
           </div>
         </Link>
 
@@ -173,12 +191,16 @@ export default async function DashboardPage() {
         </div>
 
         <div className="panel-outline px-6 py-5">
-          <div className="mono-label mb-3">Est. API spend</div>
+          <div className="mono-label mb-3">{DEMO ? "Avg API cost per run" : "Est. API spend"}</div>
           <div className="font-mono text-[28px] font-semibold text-term-text">
-            {spend != null ? `$${spend.toFixed(2)}` : "$0.00"}
+            {DEMO
+              ? runCosts.length ? `$${(totalRunCost / runCosts.length).toFixed(2)}` : "—"
+              : spend != null ? `$${spend.toFixed(2)}` : "$0.00"}
           </div>
           <div className="text-[13px] text-term-dim mt-1">
-            {usage ? `${usage.calls} calls this month` : "tracked from now on"}
+            {DEMO
+              ? runCosts.length ? `$${totalRunCost.toFixed(2)} across ${runCosts.length} runs` : "per-run tracking"
+              : usage ? `${usage.calls} calls this month` : "tracked from now on"}
           </div>
         </div>
 
@@ -186,8 +208,13 @@ export default async function DashboardPage() {
           href="/scheduled"
           className="panel-outline px-6 py-5 no-underline hover:no-underline transition-colors block"
         >
-          <div className="mono-label mb-3">Next scheduled</div>
-          {nextScheduled ? (
+          <div className="mono-label mb-3">{DEMO ? "Runs shown" : "Next scheduled"}</div>
+          {DEMO ? (
+            <>
+              <div className="font-mono text-[28px] font-semibold text-term-text">{runs.length}</div>
+              <div className="text-[13px] text-term-dim mt-1">{runSpan}</div>
+            </>
+          ) : nextScheduled ? (
             <>
               <div className="font-mono text-[15px] font-semibold leading-snug text-term-text">
                 {new Date(nextScheduled.scheduled_at).toLocaleString(undefined, {
@@ -235,7 +262,7 @@ export default async function DashboardPage() {
 
         {pillars.length > 0 && (
           <div className="panel-outline px-7 py-6 flex-1 min-w-[240px]">
-            <div className="mono-label mb-3.5">Pillar balance — this month</div>
+            <div className="mono-label mb-3.5">Pillar balance — {DEMO ? "all posts shown" : "this month"}</div>
             <div className="space-y-2.5">
               {pillars.map((p) => {
                 const count = pillarCounts[p] ?? 0;
