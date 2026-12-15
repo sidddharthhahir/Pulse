@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 
 // Public read-only demo only (rendered by layout.tsx when PULSE_DEMO=1):
 // a one-time welcome card explaining what Pulse is and where to look.
-const PORTFOLIO = "https://claude.ai/artifact/X82yznqKVPJRT4dsMwK7ae";
+const PORTFOLIO = "https://siddharthahir.dev/";
 const KEY = "pulse_demo_welcome";
 
 const STOPS = [
