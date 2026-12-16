@@ -1,5 +1,7 @@
 # Pulse
 
+[![tests](https://github.com/sidddharthhahir/Pulse/actions/workflows/tests.yml/badge.svg)](https://github.com/sidddharthhahir/Pulse/actions/workflows/tests.yml)
+
 Professional LinkedIn content pipeline that researches topics, drafts posts in your voice, and publishes only after explicit approval.
 
 ## Overview
